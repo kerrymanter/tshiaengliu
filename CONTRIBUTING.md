@@ -11,7 +11,7 @@
 ## 撰寫規範
 
 - 本倉庫文檔統一使用**繁體中文**，規則說明採中性現代白話。
-- 修改載入流程、檔案結構或典故檢索規則時，請同步檢查 `SKILL.md`、`README.md`、`prebuilt/風格DNA.md` 與 `agents/openai.yaml`，並執行 `python3 scripts/check_skill.py` 驗證通過。
+- 修改載入流程、檔案結構或典故檢索規則時，請同步檢查 `SKILL.md`、`README.md`、`prebuilt/風格DNA.md`、`prebuilt/擴充語體.md`、`references/redestillation.md` 與 `agents/openai.yaml`，並執行 `python3 scripts/check_skill.py` 與 `python3 -m unittest discover -s tests -v` 驗證通過。
 
 ## 請勿提交
 

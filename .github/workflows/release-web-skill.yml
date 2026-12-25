@@ -6,9 +6,11 @@ on:
     paths:
       - 'SKILL.md'
       - 'prebuilt/**'
+      - 'references/**'
       - 'raw/**'
       - 'allusions/**'
-      - 'scripts/check_skill.py'
+      - 'scripts/**'
+      - 'tests/**'
       - '.github/workflows/release-web-skill.yml'
   workflow_dispatch:
 
@@ -39,6 +41,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 scripts/check_skill.py
+          python3 -O scripts/check_skill.py
+          python3 -m unittest discover -s tests -v
 
           DATE="$(date -u +%Y%m%d)"
           LAST_SEQ="$(git tag -l "v${DATE}-*" | awk -F- 'NF==2 && $2 ~ /^[0-9]+$/ {n = $2 + 0; if (n > m) m = n} END {print m + 0}')"

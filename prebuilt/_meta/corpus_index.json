@@ -103,6 +103,7 @@
     "source_group": "崔致遠",
     "genre": "狀",
     "register": "四六駢文",
+    "subregister": "論事陳情",
     "occasion": "議論說理",
     "char_count": 209,
     "notable": "四六句占比 60%"
@@ -112,6 +113,7 @@
     "source_group": "崔致遠",
     "genre": "表",
     "register": "四六駢文",
+    "subregister": "論事陳情",
     "occasion": "議論說理",
     "char_count": 543,
     "notable": "四六句占比 68%"
@@ -121,6 +123,7 @@
     "source_group": "崔致遠",
     "genre": "表",
     "register": "四六駢文",
+    "subregister": "論事陳情",
     "occasion": "議論說理",
     "char_count": 874,
     "notable": "四六句占比 75%"
@@ -462,7 +465,7 @@
     "title": "奏判官韓勵改名狀",
     "source_group": "李商隱",
     "genre": "狀",
-    "register": "駢散兼行",
+    "register": "四六駢文",
     "occasion": "軍政實務",
     "char_count": 87,
     "notable": "四六句占比 47%；短篇行政事務狀"
@@ -571,6 +574,7 @@
     "source_group": "李商隱",
     "genre": "表",
     "register": "四六駢文",
+    "subregister": "論事陳情",
     "occasion": "議論說理",
     "char_count": 580,
     "notable": "四六句占比 78%"
@@ -697,6 +701,7 @@
     "source_group": "李商隱",
     "genre": "表",
     "register": "四六駢文",
+    "subregister": "論事陳情",
     "occasion": "辭讓",
     "char_count": 672,
     "notable": "四六句占比 75%"
@@ -744,7 +749,7 @@
     "register": "四六駢文",
     "occasion": "辭讓",
     "char_count": 180,
-    "notable": "四六句占比 79%"
+    "notable": "四六句占比 79%；含校勘瑕疵"
   },
   {
     "title": "前試宣州溧水縣尉胡震",
@@ -780,7 +785,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 203,
-    "notable": "處分、伏望、卻、留中不出"
+    "notable": "處分、伏望、卻、留中不出；含標點瑕疵"
   },
   {
     "title": "天井冀氏行營狀",
@@ -897,7 +902,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 348,
-    "notable": "未審、商量、處分、排比、望付、切要"
+    "notable": "未審、商量、處分、排比、望付、切要；含校勘瑕疵"
   },
   {
     "title": "幽州鎮魏使狀",
@@ -921,7 +926,7 @@
     "title": "御史中丞",
     "source_group": "李德裕",
     "genre": "狀",
-    "register": "駢散兼行",
+    "register": "中古口語公牘",
     "occasion": "議論說理",
     "char_count": 154,
     "notable": "疑原與《請增諫議大夫等品秩狀》同狀誤拆；四六句占比 46%"
@@ -1069,7 +1074,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 736,
-    "notable": "商量、伏望、即須、並不、並是、卻；含分條結構"
+    "notable": "商量、伏望、即須、並不、並是、卻；含分條結構；含校勘瑕疵"
   },
   {
     "title": "要條疏邊上事宜狀",
@@ -1123,7 +1128,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 209,
-    "notable": "未審、商量、指揮、伏望、不要、卻"
+    "notable": "未審、商量、指揮、伏望、不要、卻；含校勘瑕疵"
   },
   {
     "title": "請先降使至党項屯集處狀",
@@ -1165,7 +1170,7 @@
     "title": "請增諫議大夫等品秩狀",
     "source_group": "李德裕",
     "genre": "狀",
-    "register": "駢散兼行",
+    "register": "中古口語公牘",
     "occasion": "議論說理",
     "char_count": 201,
     "notable": "四六句占比 51%；疑原與《御史中丞》同狀誤拆"
@@ -1312,7 +1317,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 254,
-    "notable": "處分、望付、須得、便須、並不、並是"
+    "notable": "處分、望付、須得、便須、並不、並是；含校勘瑕疵"
   },
   {
     "title": "請賜仲武詔狀",
@@ -1483,7 +1488,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 126,
-    "notable": "委知"
+    "notable": "委知；含校勘瑕疵"
   },
   {
     "title": "論回鶻事宜狀",
@@ -1537,7 +1542,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 276,
-    "notable": "指揮、伏望、留中不出"
+    "notable": "指揮、伏望、留中不出；含校勘瑕疵"
   },
   {
     "title": "論幽州事宜狀",
@@ -1588,7 +1593,7 @@
     "title": "論救楊嗣復李珏陳夷直第二狀",
     "source_group": "李德裕",
     "genre": "狀",
-    "register": "中古口語公牘",
+    "register": "駢散兼行",
     "occasion": "諫議",
     "char_count": 147,
     "notable": "商量、伏望"

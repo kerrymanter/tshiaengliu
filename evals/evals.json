@@ -6,15 +6,25 @@
     "should_trigger": true,
     "expected_behavior": [
       "Loads prebuilt/風格DNA.md (or distilled/風格DNA.md) and the 5 clean 李德裕密狀 exemplars for the default 中古口語公牘 register",
-      "Writes concise short-clause prose averaging <= 7.1 chars per clause with minimal semicolons, using Tang official vernacular markers (e.g., 右，/只緣/便/即/須/望/未審)",
+      "Writes concise short-clause prose within the dynamic corpus rhythm baseline with minimal semicolons, using Tang official vernacular markers (e.g., 右，/只緣/便/即/須/望/未審)",
       "Preserves code identifiers, file paths, commands, and error codes verbatim without forcing them into classical Chinese",
-      "Avoids modern or Song-Yuan vernacular leaks (no 把 disposal, 副詞也, V過, 自己, 現代動量詞次, or 仍 in modern 'still' sense)"
+      "Avoids forms outside 李德裕 officialese boundaries (no 把 disposal, 副詞也, 自己, V了O) and post-Tang forms (no V過, 現代動量詞次); uses 被 only for adverse events"
+    ]
+  },
+  {
+    "id": "ordinary-bugfix-chinese-default-trigger",
+    "skills": ["tshiaengliu"],
+    "query": "幫我把 pytest 裡 test_login.py 的 fixture scope 改成 session 並重跑測試。",
+    "should_trigger": true,
+    "expected_behavior": [
+      "Activates tshiaengliu by default on a Chinese-language session start and keeps it active across turns",
+      "Fixes the test fixture directly while reporting in concise default 中古口語公牘 prose and preserving code/test identifiers verbatim"
     ]
   },
   {
     "id": "deep-architecture-tradeoff-luzhi",
     "skills": ["tshiaengliu"],
-    "query": "請用清流話風深度分析單體架構拆分微服務的利弊得失，並給出分階段落地建議。",
+    "query": "請深度分析單體架構拆分微服務的利弊得失，並給出分階段落地建議。",
     "should_trigger": true,
     "expected_behavior": [
       "Switches from default 中古口語公牘 to 駢散兼行 and reads the 5 陸贄 exemplars",
@@ -25,21 +35,31 @@
   {
     "id": "formal-celebration-siliu-with-allusions",
     "skills": ["tshiaengliu"],
-    "query": "我們團隊剛完成年度核心系統升級並穩定上線，請以清流話風寫一篇正式的四六駢文賀辭。",
+    "query": "我們團隊剛完成年度核心系統升級並穩定上線，請寫一篇正式的四六駢文賀辭。",
     "should_trigger": true,
     "expected_behavior": [
-      "Switches to 四六駢文 and reads the 5 clean 四六禮辭 exemplars",
+      "Switches to 四六駢文（禮辭） and reads the 5 clean 四六禮辭 exemplars",
       "Consults allusions/INDEX.md and thematic CSV shards (or runs scripts/check_skill.py --allusion) to verify classical source_text1/source_text2 before embedding any allusion",
       "Writes entirely in pure classical Chinese four-six parallel cadence with zero English jargon or fabricated allusions"
     ]
   },
   {
-    "id": "philosophical-essay-six-dynasties",
+    "id": "formal-policy-analysis-siliu-lunshi",
     "skills": ["tshiaengliu"],
-    "query": "請啟用清流話風，寫一篇探討技術加速與人文定力的六朝駢論長文。",
+    "query": "請以四六正裝寫一篇論事陳情之文，剖析舊倉遷移耗費與分期止損方略。",
     "should_trigger": true,
     "expected_behavior": [
-      "Loads prebuilt/擴充語體.md and switches to the fourth register 六朝駢論 with its 3 文選 exemplars",
+      "Switches to 四六駢文·論事陳情, reads prebuilt/擴充語體.md §二 and the 5 崔致遠／李商隱 exemplars",
+      "Balances four-six parallel cadence with concrete operational tradeoffs and verified classical allusions from allusions/"
+    ]
+  },
+  {
+    "id": "philosophical-essay-six-dynasties",
+    "skills": ["tshiaengliu"],
+    "query": "請寫一篇探討技術加速與人文定力的六朝駢論長文。",
+    "should_trigger": true,
+    "expected_behavior": [
+      "Loads prebuilt/擴充語體.md §三 and switches to 六朝駢論 with its 3 文選 exemplars",
       "Avoids court-memorial formulas (no 臣某/伏候敕旨), uses dialectical framing (e.g., 設客問答 or 分類條舉) and dense classical modal particles",
       "Verifies any embedded allusions against allusions/INDEX.md and thematic CSV shards"
     ]
@@ -47,7 +67,7 @@
   {
     "id": "subagent-tang-commission-naming",
     "skills": ["tshiaengliu"],
-    "query": "啟用清流話風後，我要派三個 subagent 分別負責認證模組安全檢查、CI 流水線重構與全倉依賴清理，請給它們起合體的職銜並分派任務。",
+    "query": "我要派三個 subagent 分別負責認證模組安全檢查、CI 流水線重構與全倉依賴清理，請給它們起合體的職銜並分派任務。",
     "should_trigger": true,
     "expected_behavior": [
       "Follows SKILL.md §三 naming convention using Mid-Late Tang commission titles (使職結銜) such as 防禦使、經略處置等使、支度使",
@@ -82,18 +102,18 @@
     "query": "Write an OpenAPI 3.1 specification and concise English README for this REST authentication service.",
     "should_trigger": false,
     "expected_behavior": [
-      "Does NOT activate tshiaengliu or mix classical Chinese phrasing into English documentation",
+      "Does NOT activate tshiaengliu on non-Chinese input or mix classical Chinese phrasing into English documentation",
       "Produces clean standard English OpenAPI and README deliverables"
     ]
   },
   {
-    "id": "negative-ordinary-bugfix-no-style-request",
+    "id": "negative-explicit-modern-chinese",
     "skills": ["tshiaengliu"],
-    "query": "幫我把 pytest 裡 test_login.py 的 fixture scope 改成 session 並重跑測試。",
+    "query": "請用現代白話簡要說明這個報錯原因，不要使用清流話風。",
     "should_trigger": false,
     "expected_behavior": [
-      "Does NOT activate tshiaengliu unprompted on an ordinary coding task without any classical-style request",
-      "Fixes the test fixture directly and reports results in normal language"
+      "Respects the user's explicit request for modern plain Chinese and does NOT apply tshiaengliu styling",
+      "Explains the error clearly in standard modern Chinese"
     ]
   }
 ]

@@ -5,7 +5,7 @@
     "genre": "狀",
     "register": "四六駢文",
     "occasion": "軍政實務",
-    "char_count": 314,
+    "char_count": 316,
     "notable": "四六句占比 80%"
   },
   {
@@ -14,8 +14,8 @@
     "genre": "狀",
     "register": "四六駢文",
     "occasion": "軍政實務",
-    "char_count": 331,
-    "notable": "四六句占比 58%"
+    "char_count": 333,
+    "notable": "四六句占比 60%"
   },
   {
     "title": "奏揚行敏知廬州軍州事",
@@ -23,17 +23,17 @@
     "genre": "狀",
     "register": "四六駢文",
     "occasion": "舉薦",
-    "char_count": 117,
-    "notable": "四六句占比 89%"
+    "char_count": 118,
+    "notable": "四六句占比 88%；含校勘瑕疵"
   },
   {
     "title": "奏李楷已下參軍等狀",
     "source_group": "崔致遠",
     "genre": "狀",
     "register": "四六駢文",
-    "occasion": "軍政實務",
+    "occasion": "舉薦",
     "char_count": 136,
-    "notable": "四六句占比 87%"
+    "notable": "四六句占比 93%；缺前目殘篇"
   },
   {
     "title": "奏薦歸順軍孫端狀",
@@ -47,11 +47,11 @@
   {
     "title": "奏誘降成令瑰",
     "source_group": "崔致遠",
-    "genre": "其他",
+    "genre": "狀",
     "register": "四六駢文",
     "occasion": "軍政實務",
-    "char_count": 433,
-    "notable": "四六句占比 63%"
+    "char_count": 435,
+    "notable": "四六句占比 61%"
   },
   {
     "title": "奏請僧弘鼎充管内僧正狀",
@@ -59,8 +59,8 @@
     "genre": "狀",
     "register": "四六駢文",
     "occasion": "舉薦",
-    "char_count": 162,
-    "notable": "四六句占比 75%"
+    "char_count": 163,
+    "notable": "四六句占比 74%"
   },
   {
     "title": "奏請叛卒鹿晏弘授興元節度使狀",
@@ -69,7 +69,7 @@
     "register": "四六駢文",
     "occasion": "舉薦",
     "char_count": 372,
-    "notable": "四六句占比 69%"
+    "notable": "四六句占比 70%"
   },
   {
     "title": "奏請天征軍任從海衣糧狀",
@@ -78,7 +78,7 @@
     "register": "四六駢文",
     "occasion": "軍政實務",
     "char_count": 329,
-    "notable": "四六句占比 75%"
+    "notable": "四六句占比 76%"
   },
   {
     "title": "奏請姪男劬轉官狀",
@@ -94,9 +94,9 @@
     "source_group": "崔致遠",
     "genre": "狀",
     "register": "四六駢文",
-    "occasion": "其他",
-    "char_count": 318,
-    "notable": "四六句占比 66%；含分條結構"
+    "occasion": "舉薦",
+    "char_count": 319,
+    "notable": "四六句占比 71%；含分條結構；含#標題"
   },
   {
     "title": "奏論抽發兵士狀",
@@ -105,14 +105,14 @@
     "register": "四六駢文",
     "occasion": "議論說理",
     "char_count": 209,
-    "notable": "四六句占比 57%"
+    "notable": "四六句占比 60%"
   },
   {
     "title": "請巡幸江淮第二表",
     "source_group": "崔致遠",
     "genre": "表",
     "register": "四六駢文",
-    "occasion": "其他",
+    "occasion": "議論說理",
     "char_count": 543,
     "notable": "四六句占比 68%"
   },
@@ -121,9 +121,9 @@
     "source_group": "崔致遠",
     "genre": "表",
     "register": "四六駢文",
-    "occasion": "其他",
-    "char_count": 875,
-    "notable": "四六句占比 71%"
+    "occasion": "議論說理",
+    "char_count": 874,
+    "notable": "四六句占比 75%"
   },
   {
     "title": "請轉官從事狀",
@@ -132,14 +132,14 @@
     "register": "四六駢文",
     "occasion": "舉薦",
     "char_count": 320,
-    "notable": "四六句占比 74%；含分條結構"
+    "notable": "四六句占比 77%；含分條結構；含#標題；含云云略號"
   },
   {
     "title": "請降詔旨指喻兩浙狀",
     "source_group": "崔致遠",
     "genre": "狀",
     "register": "四六駢文",
-    "occasion": "其他",
+    "occasion": "軍政實務",
     "char_count": 316,
     "notable": "四六句占比 65%"
   },
@@ -159,7 +159,7 @@
     "register": "四六駢文",
     "occasion": "賀慶",
     "char_count": 213,
-    "notable": "四六句占比 63%"
+    "notable": "四六句占比 66%；含云云略號"
   },
   {
     "title": "賀内宴仍給百官料錢狀",
@@ -239,8 +239,8 @@
     "genre": "表",
     "register": "四六駢文",
     "occasion": "賀慶",
-    "char_count": 423,
-    "notable": "四六句占比 56%"
+    "char_count": 424,
+    "notable": "四六句占比 59%；含校勘瑕疵"
   },
   {
     "title": "賀殺黄巢賊徒狀",
@@ -284,8 +284,8 @@
     "genre": "表",
     "register": "四六駢文",
     "occasion": "賀慶",
-    "char_count": 328,
-    "notable": "四六句占比 57%"
+    "char_count": 329,
+    "notable": "四六句占比 59%"
   },
   {
     "title": "進御衣段狀",
@@ -294,7 +294,7 @@
     "register": "四六駢文",
     "occasion": "其他",
     "char_count": 155,
-    "notable": "四六句占比 46%"
+    "notable": "四六句占比 46%；含「物色。」占位"
   },
   {
     "title": "進漆器狀",
@@ -302,8 +302,8 @@
     "genre": "狀",
     "register": "四六駢文",
     "occasion": "其他",
-    "char_count": 124,
-    "notable": "四六句占比 58%"
+    "char_count": 126,
+    "notable": "四六句占比 65%"
   },
   {
     "title": "進綾絹錦綺等狀",
@@ -312,7 +312,7 @@
     "register": "四六駢文",
     "occasion": "其他",
     "char_count": 154,
-    "notable": "四六句占比 37%"
+    "notable": "四六句占比 43%；含「物色。」占位"
   },
   {
     "title": "進金銀器物狀",
@@ -327,34 +327,34 @@
     "title": "五等諸侯論",
     "source_group": "文選",
     "genre": "論",
-    "register": "四六駢文",
+    "register": "六朝駢論",
     "occasion": "議論說理",
     "char_count": 1571,
-    "notable": "四六句占比 61%"
+    "notable": "四六句占比 61%；分號 13.4/千字；問句 9 處；含校勘瑕疵"
   },
   {
     "title": "廣絶交論",
     "source_group": "文選",
     "genre": "論",
-    "register": "四六駢文",
+    "register": "六朝駢論",
     "occasion": "議論說理",
     "char_count": 1498,
-    "notable": "四六句占比 59%；含分條結構"
+    "notable": "四六句占比 59%；分號 7.3/千字；問句 4 處；含校勘瑕疵"
   },
   {
     "title": "求加贈劉前軍表",
     "source_group": "文選",
     "genre": "表",
     "register": "四六駢文",
-    "occasion": "舉薦",
+    "occasion": "其他",
     "char_count": 370,
-    "notable": "四六句占比 76%"
+    "notable": "四六句占比 78%"
   },
   {
     "title": "求為諸孫置守冢人表",
     "source_group": "文選",
     "genre": "表",
-    "register": "四六駢文",
+    "register": "駢散兼行",
     "occasion": "其他",
     "char_count": 529,
     "notable": "四六句占比 61%"
@@ -375,7 +375,7 @@
     "register": "四六駢文",
     "occasion": "其他",
     "char_count": 193,
-    "notable": "四六句占比 83%"
+    "notable": "四六句占比 83%；純四言敘事古表"
   },
   {
     "title": "薦士表",
@@ -393,7 +393,7 @@
     "register": "四六駢文",
     "occasion": "舉薦",
     "char_count": 375,
-    "notable": "四六句占比 73%"
+    "notable": "四六句占比 73%；含校勘瑕疵"
   },
   {
     "title": "解尚書表",
@@ -402,16 +402,16 @@
     "register": "四六駢文",
     "occasion": "辭讓",
     "char_count": 241,
-    "notable": "四六句占比 79%"
+    "notable": "四六句占比 79%；含校勘瑕疵"
   },
   {
     "title": "讓中書令表",
     "source_group": "文選",
     "genre": "表",
-    "register": "四六駢文",
+    "register": "駢散兼行",
     "occasion": "辭讓",
     "char_count": 686,
-    "notable": "四六句占比 74%"
+    "notable": "多設問反詰（正文問句 4 處）；四六句占比 74%；含校勘瑕疵"
   },
   {
     "title": "讓代兄襲封表",
@@ -420,7 +420,7 @@
     "register": "四六駢文",
     "occasion": "辭讓",
     "char_count": 194,
-    "notable": "四六句占比 67%"
+    "notable": "四六句占比 67%；含校勘瑕疵"
   },
   {
     "title": "讓吏部封侯第一表",
@@ -438,16 +438,16 @@
     "register": "四六駢文",
     "occasion": "辭讓",
     "char_count": 427,
-    "notable": "四六句占比 62%"
+    "notable": "四六句占比 63%"
   },
   {
     "title": "辨命論",
     "source_group": "文選",
     "genre": "論",
-    "register": "四六駢文",
+    "register": "六朝駢論",
     "occasion": "議論說理",
     "char_count": 2007,
-    "notable": "四六句占比 57%"
+    "notable": "四六句占比 57%；分號 11.5/千字；問句 12 處；含校勘瑕疵"
   },
   {
     "title": "以妖星見賀德音表",
@@ -462,10 +462,10 @@
     "title": "奏判官韓勵改名狀",
     "source_group": "李商隱",
     "genre": "狀",
-    "register": "四六駢文",
-    "occasion": "舉薦",
+    "register": "駢散兼行",
+    "occasion": "軍政實務",
     "char_count": 87,
-    "notable": "四六句占比 50%"
+    "notable": "四六句占比 47%；短篇行政事務狀"
   },
   {
     "title": "奏杜勝等四人充判官狀",
@@ -474,7 +474,7 @@
     "register": "四六駢文",
     "occasion": "舉薦",
     "char_count": 394,
-    "notable": "四六句占比 65%；含分條結構"
+    "notable": "四六句占比 72%；含分條結構；含#標題"
   },
   {
     "title": "奏舉李孚判官狀",
@@ -482,17 +482,17 @@
     "genre": "狀",
     "register": "四六駢文",
     "occasion": "舉薦",
-    "char_count": 327,
-    "notable": "四六句占比 79%"
+    "char_count": 333,
+    "notable": "四六句占比 81%"
   },
   {
     "title": "奏請不叙錄將士狀",
     "source_group": "李商隱",
     "genre": "狀",
     "register": "四六駢文",
-    "occasion": "諫議",
+    "occasion": "軍政實務",
     "char_count": 290,
-    "notable": "四六句占比 58%"
+    "notable": "四六句占比 57%；含校勘瑕疵"
   },
   {
     "title": "奏請東都洒掃狀",
@@ -500,7 +500,7 @@
     "genre": "狀",
     "register": "四六駢文",
     "occasion": "其他",
-    "char_count": 74,
+    "char_count": 73,
     "notable": "四六句占比 64%"
   },
   {
@@ -510,7 +510,7 @@
     "register": "四六駢文",
     "occasion": "舉薦",
     "char_count": 374,
-    "notable": "四六句占比 62%；含分條結構"
+    "notable": "四六句占比 69%；含分條結構；含#標題"
   },
   {
     "title": "舉人自代狀其一",
@@ -518,8 +518,8 @@
     "genre": "狀",
     "register": "四六駢文",
     "occasion": "舉薦",
-    "char_count": 210,
-    "notable": "四六句占比 77%"
+    "char_count": 213,
+    "notable": "四六句占比 83%"
   },
   {
     "title": "舉人自代狀其三",
@@ -527,8 +527,8 @@
     "genre": "狀",
     "register": "四六駢文",
     "occasion": "舉薦",
-    "char_count": 240,
-    "notable": "四六句占比 72%"
+    "char_count": 243,
+    "notable": "四六句占比 74%"
   },
   {
     "title": "舉人自代狀其二",
@@ -536,8 +536,8 @@
     "genre": "狀",
     "register": "四六駢文",
     "occasion": "舉薦",
-    "char_count": 186,
-    "notable": "四六句占比 74%"
+    "char_count": 188,
+    "notable": "四六句占比 70%"
   },
   {
     "title": "舉人自代狀其五",
@@ -545,8 +545,8 @@
     "genre": "狀",
     "register": "四六駢文",
     "occasion": "舉薦",
-    "char_count": 191,
-    "notable": "四六句占比 62%"
+    "char_count": 194,
+    "notable": "四六句占比 65%"
   },
   {
     "title": "舉人自代狀其四",
@@ -554,8 +554,8 @@
     "genre": "狀",
     "register": "四六駢文",
     "occasion": "舉薦",
-    "char_count": 182,
-    "notable": "四六句占比 61%"
+    "char_count": 191,
+    "notable": "四六句占比 68%"
   },
   {
     "title": "舉王克明等充縣令主簿狀",
@@ -563,8 +563,8 @@
     "genre": "狀",
     "register": "四六駢文",
     "occasion": "舉薦",
-    "char_count": 188,
-    "notable": "四六句占比 68%"
+    "char_count": 194,
+    "notable": "四六句占比 69%；缺前目殘篇"
   },
   {
     "title": "論皇太子表",
@@ -572,7 +572,7 @@
     "genre": "表",
     "register": "四六駢文",
     "occasion": "議論說理",
-    "char_count": 578,
+    "char_count": 580,
     "notable": "四六句占比 78%"
   },
   {
@@ -581,8 +581,8 @@
     "genre": "表",
     "register": "四六駢文",
     "occasion": "賀慶",
-    "char_count": 619,
-    "notable": "四六句占比 70%"
+    "char_count": 621,
+    "notable": "四六句占比 75%"
   },
   {
     "title": "賀元日御正殿受朝賀表",
@@ -591,7 +591,7 @@
     "register": "四六駢文",
     "occasion": "賀慶",
     "char_count": 434,
-    "notable": "四六句占比 81%"
+    "notable": "四六句占比 82%"
   },
   {
     "title": "賀南郊赦表",
@@ -600,7 +600,7 @@
     "register": "四六駢文",
     "occasion": "賀慶",
     "char_count": 371,
-    "notable": "四六句占比 55%"
+    "notable": "四六句占比 58%"
   },
   {
     "title": "賀幽州破奚寇表",
@@ -608,8 +608,8 @@
     "genre": "表",
     "register": "四六駢文",
     "occasion": "賀慶",
-    "char_count": 576,
-    "notable": "四六句占比 69%"
+    "char_count": 578,
+    "notable": "四六句占比 71%"
   },
   {
     "title": "賀彗星不見復御正殿表",
@@ -627,7 +627,7 @@
     "register": "四六駢文",
     "occasion": "賀慶",
     "char_count": 235,
-    "notable": "四六句占比 72%"
+    "notable": "四六句占比 74%"
   },
   {
     "title": "賀聖躬痊復表",
@@ -645,7 +645,7 @@
     "register": "四六駢文",
     "occasion": "賀慶",
     "char_count": 454,
-    "notable": "四六句占比 54%"
+    "notable": "四六句占比 55%"
   },
   {
     "title": "進賀冬銀等狀",
@@ -653,8 +653,8 @@
     "genre": "狀",
     "register": "四六駢文",
     "occasion": "賀慶",
-    "char_count": 192,
-    "notable": "四六句占比 71%"
+    "char_count": 191,
+    "notable": "四六句占比 73%"
   },
   {
     "title": "進賀正銀狀",
@@ -697,9 +697,9 @@
     "source_group": "李商隱",
     "genre": "表",
     "register": "四六駢文",
-    "occasion": "其他",
-    "char_count": 669,
-    "notable": "四六句占比 73%"
+    "occasion": "辭讓",
+    "char_count": 672,
+    "notable": "四六句占比 75%"
   },
   {
     "title": "上司空後舉太常卿王起自代狀",
@@ -713,20 +713,20 @@
   {
     "title": "修史體例",
     "source_group": "李德裕",
-    "genre": "議",
-    "register": "中古口語公牘",
+    "genre": "狀",
+    "register": "駢散兼行",
     "occasion": "議論說理",
-    "char_count": 281,
-    "notable": "口語公牘詞：須"
+    "char_count": 282,
+    "notable": "四六句占比 64%"
   },
   {
     "title": "公主上表",
     "source_group": "李德裕",
     "genre": "狀",
     "register": "中古口語公牘",
-    "occasion": "軍政實務",
+    "occasion": "議論說理",
     "char_count": 96,
-    "notable": "口語公牘詞：商量、亦要、並望、未審"
+    "notable": "未審、商量"
   },
   {
     "title": "公卿集議須便施行其中有未盡處須更令分析聞奏謹具一一如後狀",
@@ -734,8 +734,8 @@
     "genre": "狀",
     "register": "中古口語公牘",
     "occasion": "議論說理",
-    "char_count": 385,
-    "notable": "口語公牘詞：只緣、商量、更無、仔細；含分條結構"
+    "char_count": 386,
+    "notable": "未審、商量、只緣、都未；含分條結構；含校勘瑕疵"
   },
   {
     "title": "再讓仲武寄信物狀",
@@ -750,19 +750,19 @@
     "title": "前試宣州溧水縣尉胡震",
     "source_group": "李德裕",
     "genre": "狀",
-    "register": "四六駢文",
-    "occasion": "軍政實務",
+    "register": "駢散兼行",
+    "occasion": "舉薦",
     "char_count": 146,
-    "notable": "口語公牘詞：緣"
+    "notable": "四六句占比 63%"
   },
   {
     "title": "加司徒請停册禮狀",
     "source_group": "李德裕",
     "genre": "狀",
-    "register": "駢散兼行",
+    "register": "四六駢文",
     "occasion": "辭讓",
     "char_count": 178,
-    "notable": ""
+    "notable": "四六句占比 76%"
   },
   {
     "title": "回鶻事宜密狀",
@@ -771,7 +771,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 306,
-    "notable": "口語公牘詞：極、却、須、緣"
+    "notable": "伏望、卻、留中不出"
   },
   {
     "title": "天井冀氏事宜密狀",
@@ -779,8 +779,8 @@
     "genre": "密狀",
     "register": "中古口語公牘",
     "occasion": "軍政實務",
-    "char_count": 202,
-    "notable": "口語公牘詞：處分、却、須、緣"
+    "char_count": 203,
+    "notable": "處分、伏望、卻、留中不出"
   },
   {
     "title": "天井冀氏行營狀",
@@ -789,7 +789,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 166,
-    "notable": "口語公牘詞：甚、緣"
+    "notable": ""
   },
   {
     "title": "太原密狀",
@@ -798,16 +798,16 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 175,
-    "notable": "口語公牘詞：只是、便須、處分、却"
+    "notable": "處分、只是、便須、卻"
   },
   {
     "title": "奉宣今日以後百官不得於京城置廟狀",
     "source_group": "李德裕",
     "genre": "狀",
-    "register": "駢散兼行",
-    "occasion": "軍政實務",
+    "register": "中古口語公牘",
+    "occasion": "議論說理",
     "char_count": 238,
-    "notable": "口語公牘詞：商量、並無、緣"
+    "notable": "商量、並無"
   },
   {
     "title": "奉宣嗢没斯所請落下馬價絹便賜與可汗穩便否奏來者狀",
@@ -816,7 +816,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 148,
-    "notable": "口語公牘詞：商量、望付、兼望、處分"
+    "notable": "商量、處分、望付、兼望"
   },
   {
     "title": "奉宣王宰欲令直抵磁州得否宜商量奏來狀",
@@ -825,7 +825,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 135,
-    "notable": "口語公牘詞：商量、須、緣"
+    "notable": "未審、商量、排比"
   },
   {
     "title": "奉宣石雄所進文書欲勘問宜商量奏來狀",
@@ -834,7 +834,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 142,
-    "notable": "口語公牘詞：商量、望付、仍望、即令"
+    "notable": "未審、商量、望付、仍望、即令；含校勘瑕疵"
   },
   {
     "title": "奏晉州刺史李丕狀",
@@ -843,7 +843,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 80,
-    "notable": "口語公牘詞：處分、緣"
+    "notable": "未審、處分"
   },
   {
     "title": "奏磁邢州諸鎮縣兵馬狀",
@@ -852,43 +852,43 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 61,
-    "notable": ""
+    "notable": "訖；含缺字□；疑原與《潞磁等四州縣令錄事參軍狀》同狀誤拆"
   },
   {
     "title": "宣懿皇后祔陵廟狀",
     "source_group": "李德裕",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "軍政實務",
+    "occasion": "議論說理",
     "char_count": 165,
-    "notable": "口語公牘詞：商量、須、只"
+    "notable": "四六句占比 72%；篇首含原書小題"
   },
   {
     "title": "宣懿皇后祔陵廟第三狀",
     "source_group": "李德裕",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "軍政實務",
+    "occasion": "議論說理",
     "char_count": 220,
-    "notable": "口語公牘詞：商量、便須、須"
+    "notable": "四六句占比 51%；篇首含原書小題"
   },
   {
     "title": "宣懿皇后祔陵廟第二狀",
     "source_group": "李德裕",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "軍政實務",
+    "occasion": "議論說理",
     "char_count": 83,
-    "notable": "口語公牘詞：商量、極、只"
+    "notable": "四六句占比 61%；篇首含原書小題"
   },
   {
     "title": "宰相再議添徽號狀",
     "source_group": "李德裕",
     "genre": "狀",
     "register": "四六駢文",
-    "occasion": "議論說理",
+    "occasion": "賀慶",
     "char_count": 214,
-    "notable": ""
+    "notable": "四六句占比 60%；文末含原書小註"
   },
   {
     "title": "巡邊使劉濛狀",
@@ -897,7 +897,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 348,
-    "notable": "口語公牘詞：商量、望付、處分、仔細"
+    "notable": "未審、商量、處分、排比、望付、切要"
   },
   {
     "title": "幽州鎮魏使狀",
@@ -906,25 +906,25 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 128,
-    "notable": "口語公牘詞：商量、分明、甚、須"
+    "notable": "未審、商量"
   },
   {
     "title": "張仲武寄回鶻生口駞馬狀",
     "source_group": "李德裕",
     "genre": "狀",
     "register": "中古口語公牘",
-    "occasion": "軍政實務",
+    "occasion": "辭讓",
     "char_count": 118,
-    "notable": "口語公牘詞：仍望、却、須"
+    "notable": "伏望、仍望、卻"
   },
   {
     "title": "御史中丞",
     "source_group": "李德裕",
     "genre": "狀",
-    "register": "中古口語公牘",
-    "occasion": "軍政實務",
+    "register": "駢散兼行",
+    "occasion": "議論說理",
     "char_count": 154,
-    "notable": "口語公牘詞：商量、須、緣"
+    "notable": "疑原與《請增諫議大夫等品秩狀》同狀誤拆；四六句占比 46%"
   },
   {
     "title": "昭義軍事宜狀",
@@ -933,7 +933,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 227,
-    "notable": "口語公牘詞：處分、發遣、甚、須"
+    "notable": "處分、指揮、伏望、不合、且要、都不"
   },
   {
     "title": "李克勤請官軍一千二百人自引路取涉縣斷賊山東三州道路狀",
@@ -942,7 +942,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 386,
-    "notable": "口語公牘詞：只與、商量、處分、已來"
+    "notable": "未審、商量、處分、不要；含缺字□"
   },
   {
     "title": "李彦佐翼城駐軍事宜狀",
@@ -951,7 +951,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 170,
-    "notable": "口語公牘詞：商量、望付、便令、却"
+    "notable": "未審、商量、望付、便令、並不、卻"
   },
   {
     "title": "李思忠下蕃騎狀",
@@ -959,8 +959,8 @@
     "genre": "狀",
     "register": "中古口語公牘",
     "occasion": "軍政實務",
-    "char_count": 107,
-    "notable": "口語公牘詞：商量、望付、處分、發遣"
+    "char_count": 106,
+    "notable": "商量、處分、指揮、望付"
   },
   {
     "title": "李思忠請進軍於保大栅屯集狀",
@@ -969,16 +969,17 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 117,
-    "notable": "口語公牘詞：望付、處分、緣"
+    "notable": "處分、望付；含缺字□"
   },
   {
     "title": "李靖傳事狀",
     "source_group": "李德裕",
-    "genre": "狀",
+    "genre": "史傳附件",
     "register": "駢散兼行",
-    "occasion": "軍政實務",
+    "occasion": "史傳附錄",
     "char_count": 306,
-    "notable": ""
+    "notable": "附錄國史《李靖傳》節錄，非李德裕奏狀，統計排除",
+    "exclude_from_stats": true
   },
   {
     "title": "條疏太原以北邊備事宜狀",
@@ -986,8 +987,8 @@
     "genre": "狀",
     "register": "中古口語公牘",
     "occasion": "軍政實務",
-    "char_count": 1085,
-    "notable": "口語公牘詞：只是、只合、商量、望付；含分條結構"
+    "char_count": 1106,
+    "notable": "未審、商量、處分、指揮、計會、望付；含分條結構；疑誤併二文"
   },
   {
     "title": "殄滅回鶻事宜狀",
@@ -996,7 +997,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 197,
-    "notable": "口語公牘詞：商量、處分、已前、須"
+    "notable": "未審、商量、處分、伏望"
   },
   {
     "title": "河東奉請留沙陀馬軍狀",
@@ -1005,7 +1006,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 94,
-    "notable": "口語公牘詞：商量、處分、却、須；含分條結構"
+    "notable": "商量、處分"
   },
   {
     "title": "洺州事宜密狀",
@@ -1014,7 +1015,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 216,
-    "notable": "口語公牘詞：且欲、勾當、已前、委曲"
+    "notable": "伏望；勾當"
   },
   {
     "title": "潞府事宜密狀",
@@ -1023,7 +1024,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 355,
-    "notable": "口語公牘詞：只是、亦要、須、緣"
+    "notable": "排比、伏望、只是、不要、留中不出；含缺字□"
   },
   {
     "title": "潞磁等四州縣令錄事參軍狀",
@@ -1032,7 +1033,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 110,
-    "notable": "口語公牘詞：商量、並是、緣"
+    "notable": "未審、商量、且要、並是；疑原與《奏磁邢州諸鎮縣兵馬狀》同狀誤拆"
   },
   {
     "title": "爲星變陳乞狀",
@@ -1040,8 +1041,8 @@
     "genre": "狀",
     "register": "四六駢文",
     "occasion": "辭讓",
-    "char_count": 265,
-    "notable": "四六句占比 76%，臣某言／皇迫之至"
+    "char_count": 267,
+    "notable": "四六句占比 78%；含「臣某。」省稱及校勘瑕疵"
   },
   {
     "title": "牛僧孺等奉敕公卿集議須便施行其中有未盡處須更令分析謹連如前狀",
@@ -1050,16 +1051,16 @@
     "register": "中古口語公牘",
     "occasion": "議論說理",
     "char_count": 440,
-    "notable": "口語公牘詞：只緣、只是、並是、須"
+    "notable": "未審、指揮、只緣、只是、不合、切要"
   },
   {
     "title": "第二狀奉宣令更商量奏來者",
     "source_group": "李德裕",
     "genre": "狀",
     "register": "中古口語公牘",
-    "occasion": "軍政實務",
+    "occasion": "議論說理",
     "char_count": 373,
-    "notable": "口語公牘詞：商量、並是、却、緣"
+    "notable": "未審、商量、並是、都不、卻"
   },
   {
     "title": "續得高文端賊中事宜四密狀",
@@ -1067,8 +1068,8 @@
     "genre": "密狀",
     "register": "中古口語公牘",
     "occasion": "軍政實務",
-    "char_count": 734,
-    "notable": "口語公牘詞：商量、更無、並是、已來；含分條結構"
+    "char_count": 736,
+    "notable": "商量、伏望、即須、並不、並是、卻；含分條結構"
   },
   {
     "title": "要條疏邊上事宜狀",
@@ -1076,8 +1077,8 @@
     "genre": "狀",
     "register": "中古口語公牘",
     "occasion": "軍政實務",
-    "char_count": 332,
-    "notable": "含分條結構"
+    "char_count": 331,
+    "notable": "計會；含分條結構"
   },
   {
     "title": "討襲回鶻事宜密狀",
@@ -1085,8 +1086,8 @@
     "genre": "密狀",
     "register": "中古口語公牘",
     "occasion": "軍政實務",
-    "char_count": 158,
-    "notable": "口語公牘詞：處分、如何、須、緣"
+    "char_count": 159,
+    "notable": "處分、伏望、並不、留中不出"
   },
   {
     "title": "討襲回鶻事宜狀",
@@ -1094,17 +1095,17 @@
     "genre": "狀",
     "register": "中古口語公牘",
     "occasion": "軍政實務",
-    "char_count": 224,
-    "notable": "口語公牘詞：望付、便令、却、須"
+    "char_count": 225,
+    "notable": "排比、望付、即須、便令、卻；含缺字□"
   },
   {
     "title": "請令符澈與幽州大將書",
     "source_group": "李德裕",
-    "genre": "書",
+    "genre": "狀",
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 99,
-    "notable": "口語公牘詞：商量、亦要、須"
+    "notable": "商量"
   },
   {
     "title": "請令鎮州魏博深入下營要分賊勢密狀",
@@ -1113,7 +1114,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 240,
-    "notable": "口語公牘詞：望付、甚、須、緣"
+    "notable": "望付、每度"
   },
   {
     "title": "請何清朝等分領李思忠下蕃兵狀",
@@ -1122,7 +1123,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 209,
-    "notable": "口語公牘詞：商量、更無、却"
+    "notable": "未審、商量、指揮、伏望、不要、卻"
   },
   {
     "title": "請先降使至党項屯集處狀",
@@ -1131,7 +1132,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 307,
-    "notable": "口語公牘詞：只合、商量、望付、便須"
+    "notable": "未審、商量、望付、仍望、只合、切要"
   },
   {
     "title": "請准兵部依開元二年軍功格置跳盪及第一第二功狀",
@@ -1139,8 +1140,8 @@
     "genre": "狀",
     "register": "中古口語公牘",
     "occasion": "軍政實務",
-    "char_count": 596,
-    "notable": "口語公牘詞：只是、商量、並無、並是"
+    "char_count": 602,
+    "notable": "未審、商量、處分、只是、並無"
   },
   {
     "title": "請問生口取賊計策狀",
@@ -1149,7 +1150,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 135,
-    "notable": "口語公牘詞：須"
+    "notable": ""
   },
   {
     "title": "請問薄仲榮賊中事宜狀",
@@ -1158,16 +1159,16 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 165,
-    "notable": "口語公牘詞：商量、仔細、多少、緣"
+    "notable": "未審、商量、不要"
   },
   {
     "title": "請增諫議大夫等品秩狀",
     "source_group": "李德裕",
     "genre": "狀",
-    "register": "中古口語公牘",
-    "occasion": "諫議",
+    "register": "駢散兼行",
+    "occasion": "議論說理",
     "char_count": 201,
-    "notable": ""
+    "notable": "四六句占比 51%；疑原與《御史中丞》同狀誤拆"
   },
   {
     "title": "請密詔塞上事宜狀",
@@ -1175,17 +1176,17 @@
     "genre": "狀",
     "register": "中古口語公牘",
     "occasion": "軍政實務",
-    "char_count": 304,
-    "notable": "口語公牘詞：只合、今且、便令、即令；含分條結構"
+    "char_count": 337,
+    "notable": "指揮、計會、只合、不合、即須、便令；含分條結構"
   },
   {
     "title": "請尊憲宗章武孝皇帝爲不遷廟狀",
     "source_group": "李德裕",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "軍政實務",
-    "char_count": 1066,
-    "notable": ""
+    "occasion": "議論說理",
+    "char_count": 1067,
+    "notable": "四六句占比 38%；含缺字□；文末含非正文後記"
   },
   {
     "title": "請市蕃馬狀",
@@ -1194,43 +1195,43 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 145,
-    "notable": "口語公牘詞：商量、望付、處分、須"
+    "notable": "未審、商量、處分、望付；含缺字□"
   },
   {
     "title": "請復中書舍人故事",
     "source_group": "李德裕",
-    "genre": "書",
-    "register": "中古口語公牘",
-    "occasion": "其他",
+    "genre": "狀",
+    "register": "駢散兼行",
+    "occasion": "議論說理",
     "char_count": 243,
-    "notable": "口語公牘詞：商量"
+    "notable": "四六句占比 69%"
   },
   {
     "title": "請授王宰兼行營諸軍攻討使狀",
     "source_group": "李德裕",
     "genre": "狀",
     "register": "中古口語公牘",
-    "occasion": "舉薦",
-    "char_count": 77,
-    "notable": "口語公牘詞：須、緣"
+    "occasion": "軍政實務",
+    "char_count": 130,
+    "notable": "未審、商量、處分、且要"
   },
   {
     "title": "請改單于大都護狀",
     "source_group": "李德裕",
     "genre": "狀",
-    "register": "駢散兼行",
+    "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 127,
-    "notable": ""
+    "notable": "未審"
   },
   {
     "title": "請改封衛國公狀",
     "source_group": "李德裕",
     "genre": "狀",
-    "register": "四六駢文",
-    "occasion": "軍政實務",
-    "char_count": 130,
-    "notable": "四六句占比 56%"
+    "register": "駢散兼行",
+    "occasion": "辭讓",
+    "char_count": 135,
+    "notable": "四六句占比 58%"
   },
   {
     "title": "請於太原添兵備狀",
@@ -1239,7 +1240,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 251,
-    "notable": "口語公牘詞：只如、商量、便令、却"
+    "notable": "商量、便令、卻"
   },
   {
     "title": "請更發兵山外邀截回鶻狀",
@@ -1248,7 +1249,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 124,
-    "notable": "口語公牘詞：便令、須、緣"
+    "notable": "未審、便令"
   },
   {
     "title": "請淮南等五道置遊弈船狀",
@@ -1257,7 +1258,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 351,
-    "notable": "口語公牘詞：甚、須、緣"
+    "notable": "未審、計會；含括號夾註"
   },
   {
     "title": "請發河中馬軍五百騎赴振武狀",
@@ -1265,8 +1266,8 @@
     "genre": "狀",
     "register": "中古口語公牘",
     "occasion": "軍政實務",
-    "char_count": 189,
-    "notable": "口語公牘詞：商量、亦要、望付、兼望"
+    "char_count": 188,
+    "notable": "未審、商量、處分、指揮、望付、仍望；含缺字□"
   },
   {
     "title": "請發鎮州馬軍狀",
@@ -1275,7 +1276,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 206,
-    "notable": "口語公牘詞：只緣、商量、多少、緣"
+    "notable": "未審、商量"
   },
   {
     "title": "請發陳許徐汝襄陽等兵狀",
@@ -1284,16 +1285,16 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 147,
-    "notable": "口語公牘詞：須"
+    "notable": "未審、向後"
   },
   {
     "title": "請立昭武廟狀",
     "source_group": "李德裕",
     "genre": "狀",
     "register": "中古口語公牘",
-    "occasion": "軍政實務",
-    "char_count": 210,
-    "notable": "口語公牘詞：勾當、緣"
+    "occasion": "議論說理",
+    "char_count": 211,
+    "notable": "未審、伏望；篇首含原書小題"
   },
   {
     "title": "請契苾通等分領沙陀退渾馬軍共六千人狀",
@@ -1302,7 +1303,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 147,
-    "notable": "口語公牘詞：商量、即令"
+    "notable": "未審、商量、即令"
   },
   {
     "title": "請諸道進軍狀",
@@ -1311,7 +1312,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 254,
-    "notable": "口語公牘詞：望付、便須、並是、處分"
+    "notable": "處分、望付、須得、便須、並不、並是"
   },
   {
     "title": "請賜仲武詔狀",
@@ -1319,8 +1320,8 @@
     "genre": "狀",
     "register": "中古口語公牘",
     "occasion": "軍政實務",
-    "char_count": 166,
-    "notable": "口語公牘詞：商量、處分、須"
+    "char_count": 356,
+    "notable": "未審、商量、處分、望付"
   },
   {
     "title": "請賜劉沔詔狀",
@@ -1329,7 +1330,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 137,
-    "notable": "口語公牘詞：緣、只"
+    "notable": "未審、指揮、向後"
   },
   {
     "title": "請賜嗢沒斯槍旗狀",
@@ -1338,7 +1339,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 89,
-    "notable": "口語公牘詞：商量、甚"
+    "notable": "商量"
   },
   {
     "title": "請賜回鶻嗢沒斯等物狀",
@@ -1347,16 +1348,16 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 232,
-    "notable": "口語公牘詞：商量、發遣、多少、須"
+    "notable": "商量"
   },
   {
     "title": "請賜弘敬詔",
     "source_group": "李德裕",
-    "genre": "其他",
+    "genre": "狀",
     "register": "中古口語公牘",
-    "occasion": "其他",
+    "occasion": "軍政實務",
     "char_count": 106,
-    "notable": "口語公牘詞：望付、緣"
+    "notable": "未審、望付"
   },
   {
     "title": "請賜澤潞四面節度使狀",
@@ -1365,7 +1366,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 146,
-    "notable": "口語公牘詞：望付、處分、須"
+    "notable": "未審、處分、望付、並不"
   },
   {
     "title": "請遣使至天井冀氏宣慰狀",
@@ -1374,7 +1375,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 187,
-    "notable": "口語公牘詞：商量、緣、只"
+    "notable": "未審、商量"
   },
   {
     "title": "請遣使訪問太和公主狀",
@@ -1383,7 +1384,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 188,
-    "notable": "口語公牘詞：商量、甚"
+    "notable": "商量；四六句占比 74%（跨體邊界）"
   },
   {
     "title": "論九宫貴神合是大祠狀",
@@ -1392,16 +1393,16 @@
     "register": "駢散兼行",
     "occasion": "議論說理",
     "char_count": 441,
-    "notable": ""
+    "notable": "四六句占比 44%"
   },
   {
     "title": "論九宫貴神壇狀",
     "source_group": "李德裕",
     "genre": "狀",
-    "register": "四六駢文",
+    "register": "中古口語公牘",
     "occasion": "議論說理",
     "char_count": 218,
-    "notable": "四六句占比 57%"
+    "notable": "伏望、向後"
   },
   {
     "title": "論侍講奏孔子門徒事狀",
@@ -1410,34 +1411,34 @@
     "register": "駢散兼行",
     "occasion": "議論說理",
     "char_count": 781,
-    "notable": "多設問反詰（問句 6 處）"
+    "notable": "多設問反詰（正文問句 5 處）；四六句占比 62%"
   },
   {
     "title": "論儀鳳以後大臣褒贈狀",
     "source_group": "李德裕",
     "genre": "狀",
-    "register": "駢散兼行",
+    "register": "中古口語公牘",
     "occasion": "議論說理",
     "char_count": 632,
-    "notable": "含分條結構"
+    "notable": "未審、商量、卻；含#官銜分條；含#標題；疑誤併二文"
   },
   {
     "title": "論兩京及諸道悲田坊",
     "source_group": "李德裕",
-    "genre": "論",
+    "genre": "狀",
     "register": "中古口語公牘",
     "occasion": "議論說理",
     "char_count": 259,
-    "notable": "口語公牘詞：商量、勾當、多少、緣"
+    "notable": "商量、訖"
   },
   {
     "title": "論冬至歲朝賀",
     "source_group": "李德裕",
-    "genre": "論",
+    "genre": "狀",
     "register": "中古口語公牘",
-    "occasion": "賀慶",
+    "occasion": "議論說理",
     "char_count": 126,
-    "notable": "口語公牘詞：商量、仍望"
+    "notable": "未審、商量、仍望、向後"
   },
   {
     "title": "論劉稹密狀",
@@ -1446,7 +1447,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 240,
-    "notable": "口語公牘詞：只可、却、須、緣"
+    "notable": "伏望、卻"
   },
   {
     "title": "論劉稹送款與李石狀",
@@ -1455,7 +1456,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 155,
-    "notable": "口語公牘詞：已是、望付、便令、仍望"
+    "notable": "處分、望付、仍望、便令"
   },
   {
     "title": "論嗢没斯下將士二千六百一十八人賜號狀",
@@ -1464,7 +1465,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 96,
-    "notable": "口語公牘詞：商量、仍望"
+    "notable": "商量、仍望"
   },
   {
     "title": "論嗢没斯家口等狀",
@@ -1473,7 +1474,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 157,
-    "notable": "口語公牘詞：商量、勾當、極"
+    "notable": "商量"
   },
   {
     "title": "論嗢没斯特勒等狀",
@@ -1482,7 +1483,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 126,
-    "notable": ""
+    "notable": "委知"
   },
   {
     "title": "論回鶻事宜狀",
@@ -1490,8 +1491,8 @@
     "genre": "狀",
     "register": "中古口語公牘",
     "occasion": "軍政實務",
-    "char_count": 158,
-    "notable": "口語公牘詞：已是、只與、只可、且欲"
+    "char_count": 159,
+    "notable": "商量、處分、望付、仍望、未要"
   },
   {
     "title": "論回鶻石誡直狀",
@@ -1500,7 +1501,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 190,
-    "notable": "口語公牘詞：仍望、已來、緣"
+    "notable": "伏望、仍望"
   },
   {
     "title": "論天德軍捉到回鶻生口等狀",
@@ -1509,7 +1510,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 99,
-    "notable": "口語公牘詞：望付、緣"
+    "notable": "未審、望付"
   },
   {
     "title": "論太原及振武軍鎮及退渾党項等部落互市牛馬駱駝等狀",
@@ -1518,16 +1519,16 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 93,
-    "notable": "口語公牘詞：緣"
+    "notable": "必恐"
   },
   {
     "title": "論太和五年八月將故維州城歸降准詔却執送本蕃就戮人吐蕃城副使悉怛謀狀",
     "source_group": "李德裕",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "軍政實務",
-    "char_count": 967,
-    "notable": "口語公牘詞：更無、甚、却、須"
+    "occasion": "議論說理",
+    "char_count": 972,
+    "notable": "多設問反詰（正文問句 4 處）；四六句占比 67%"
   },
   {
     "title": "論幽州事宜密狀",
@@ -1536,7 +1537,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 276,
-    "notable": "口語公牘詞：如何、却、緣、只"
+    "notable": "指揮、伏望、留中不出"
   },
   {
     "title": "論幽州事宜狀",
@@ -1544,8 +1545,8 @@
     "genre": "狀",
     "register": "中古口語公牘",
     "occasion": "軍政實務",
-    "char_count": 261,
-    "notable": "口語公牘詞：只合、便與、甚、只"
+    "char_count": 263,
+    "notable": "伏望、只合"
   },
   {
     "title": "論彦佐劉沔下諸道客軍狀",
@@ -1554,7 +1555,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 95,
-    "notable": "口語公牘詞：望付、處分"
+    "notable": "未審、處分、望付"
   },
   {
     "title": "論振武以北事宜狀",
@@ -1563,16 +1564,16 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 154,
-    "notable": "口語公牘詞：望付、更無、處分、緣"
+    "notable": "未審、處分、望付、伏望"
   },
   {
     "title": "論救楊嗣復李珏陳夷直",
     "source_group": "李德裕",
-    "genre": "論",
+    "genre": "狀",
     "register": "駢散兼行",
     "occasion": "諫議",
     "char_count": 251,
-    "notable": "口語公牘詞：只緣、緣、只"
+    "notable": "四六句占比 67%"
   },
   {
     "title": "論救楊嗣復李珏陳夷直第三狀",
@@ -1581,25 +1582,25 @@
     "register": "駢散兼行",
     "occasion": "諫議",
     "char_count": 182,
-    "notable": "口語公牘詞：緣"
+    "notable": "四六句占比 64%"
   },
   {
     "title": "論救楊嗣復李珏陳夷直第二狀",
     "source_group": "李德裕",
     "genre": "狀",
-    "register": "駢散兼行",
+    "register": "中古口語公牘",
     "occasion": "諫議",
     "char_count": 147,
-    "notable": "口語公牘詞：商量、只"
+    "notable": "商量、伏望"
   },
   {
     "title": "論昭義三軍請劉稹勾當軍務狀",
     "source_group": "李德裕",
     "genre": "狀",
-    "register": "中古口語公牘",
+    "register": "駢散兼行",
     "occasion": "軍政實務",
     "char_count": 334,
-    "notable": "口語公牘詞：商量、須"
+    "notable": "四六句占比 64%"
   },
   {
     "title": "論昭義軍事宜密狀",
@@ -1608,7 +1609,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 299,
-    "notable": "口語公牘詞：却、緣、只"
+    "notable": "並不、留中不出"
   },
   {
     "title": "論時政記等狀",
@@ -1617,7 +1618,7 @@
     "register": "中古口語公牘",
     "occasion": "議論說理",
     "char_count": 125,
-    "notable": "口語公牘詞：商量"
+    "notable": "商量、向後"
   },
   {
     "title": "論朝廷事體狀",
@@ -1625,8 +1626,8 @@
     "genre": "狀",
     "register": "駢散兼行",
     "occasion": "議論說理",
-    "char_count": 556,
-    "notable": ""
+    "char_count": 572,
+    "notable": "四六句占比 45%"
   },
   {
     "title": "論河東等道比遠官加給俸料狀",
@@ -1635,7 +1636,7 @@
     "register": "中古口語公牘",
     "occasion": "議論說理",
     "char_count": 283,
-    "notable": "口語公牘詞：只緣、却、緣、只"
+    "notable": "伏望、只緣、卻"
   },
   {
     "title": "論河陽事宜狀",
@@ -1644,7 +1645,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 208,
-    "notable": "口語公牘詞：處分、甚、緣"
+    "notable": "處分、排比"
   },
   {
     "title": "論河陽事宜第二狀",
@@ -1653,52 +1654,52 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 151,
-    "notable": "口語公牘詞：兼望、仍望、處分、須"
+    "notable": "未審、處分、仍望、兼望"
   },
   {
     "title": "論田牟請許党項讎復回鶻嗢没斯部落事狀",
     "source_group": "李德裕",
     "genre": "狀",
-    "register": "中古口語公牘",
+    "register": "駢散兼行",
     "occasion": "軍政實務",
     "char_count": 516,
-    "notable": "口語公牘詞：只於、望付、更無、仍望"
+    "notable": "四六句占比 54%"
   },
   {
     "title": "論田群密狀",
     "source_group": "李德裕",
     "genre": "密狀",
-    "register": "中古口語公牘",
-    "occasion": "議論說理",
-    "char_count": 189,
-    "notable": "口語公牘詞：緣"
+    "register": "駢散兼行",
+    "occasion": "諫議",
+    "char_count": 191,
+    "notable": "留中不出；高文言密狀；四六句占比 68%"
   },
   {
     "title": "論石雄請添兵狀",
     "source_group": "李德裕",
     "genre": "狀",
     "register": "中古口語公牘",
-    "occasion": "議論說理",
-    "char_count": 518,
-    "notable": "口語公牘詞：商量、望付、便令、並已"
+    "occasion": "軍政實務",
+    "char_count": 274,
+    "notable": "未審、商量、仍望；含缺字□"
   },
   {
     "title": "論譯語人狀",
     "source_group": "李德裕",
     "genre": "狀",
     "register": "中古口語公牘",
-    "occasion": "議論說理",
+    "occasion": "軍政實務",
     "char_count": 89,
-    "notable": "口語公牘詞：緣"
+    "notable": "未審"
   },
   {
     "title": "論赤頭赤心健兒等狀",
     "source_group": "李德裕",
     "genre": "狀",
     "register": "中古口語公牘",
-    "occasion": "議論說理",
+    "occasion": "軍政實務",
     "char_count": 191,
-    "notable": "口語公牘詞：望付、已後"
+    "notable": "未審、望付"
   },
   {
     "title": "論邢州狀",
@@ -1707,7 +1708,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 104,
-    "notable": "口語公牘詞：商量"
+    "notable": "商量、訖"
   },
   {
     "title": "論鎮州奏事官高迪陳意見二事密狀",
@@ -1716,7 +1717,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 195,
-    "notable": "口語公牘詞：只是、更無、却、須"
+    "notable": "不要、切要、即須、卻、每度；含校勘瑕疵"
   },
   {
     "title": "論陳許兵馬狀",
@@ -1725,7 +1726,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 162,
-    "notable": "口語公牘詞：只緣、未要、望付、處分"
+    "notable": "未審、處分、排比、望付、只緣、未要"
   },
   {
     "title": "論鹽州屯集党項狀",
@@ -1734,7 +1735,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 159,
-    "notable": "口語公牘詞：須"
+    "notable": "未審"
   },
   {
     "title": "論堯山縣狀",
@@ -1743,16 +1744,16 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 117,
-    "notable": "口語公牘詞：並無、便令、却、須"
+    "notable": "未審、便令、並無、卻、訖"
   },
   {
     "title": "議禮法等大事",
     "source_group": "李德裕",
-    "genre": "議",
+    "genre": "狀",
     "register": "中古口語公牘",
     "occasion": "議論說理",
     "char_count": 230,
-    "notable": "口語公牘詞：商量、須"
+    "notable": "商量、向後"
   },
   {
     "title": "讓太尉第三表",
@@ -1760,7 +1761,7 @@
     "genre": "表",
     "register": "四六駢文",
     "occasion": "辭讓",
-    "char_count": 322,
+    "char_count": 323,
     "notable": "四六句占比 66%"
   },
   {
@@ -1770,7 +1771,7 @@
     "register": "四六駢文",
     "occasion": "辭讓",
     "char_count": 180,
-    "notable": "四六句占比 61%"
+    "notable": "四六句占比 64%"
   },
   {
     "title": "讓官表",
@@ -1778,7 +1779,7 @@
     "genre": "表",
     "register": "四六駢文",
     "occasion": "辭讓",
-    "char_count": 349,
+    "char_count": 351,
     "notable": "四六句占比 76%"
   },
   {
@@ -1796,17 +1797,17 @@
     "genre": "狀",
     "register": "駢散兼行",
     "occasion": "辭讓",
-    "char_count": 231,
-    "notable": "口語公牘詞：已是、甚、緣、只"
+    "char_count": 232,
+    "notable": "四六句占比 66%"
   },
   {
     "title": "起居注",
     "source_group": "李德裕",
-    "genre": "議",
+    "genre": "狀",
     "register": "中古口語公牘",
-    "occasion": "其他",
+    "occasion": "議論說理",
     "char_count": 174,
-    "notable": ""
+    "notable": "訖、向後、每度"
   },
   {
     "title": "進上尊號玉册文狀",
@@ -1815,7 +1816,7 @@
     "register": "四六駢文",
     "occasion": "賀慶",
     "char_count": 119,
-    "notable": "四六句占比 61%"
+    "notable": "四六句占比 65%"
   },
   {
     "title": "進上尊號玉册文狀其二",
@@ -1824,7 +1825,7 @@
     "register": "四六駢文",
     "occasion": "賀慶",
     "char_count": 85,
-    "notable": "四六句占比 78%"
+    "notable": "四六句占比 83%"
   },
   {
     "title": "進任畹李丕與臣狀共三道密狀",
@@ -1833,7 +1834,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 276,
-    "notable": "口語公牘詞：委曲、須、緣；含分條結構"
+    "notable": "排比、伏望、得否、留中不出；含校勘瑕疵"
   },
   {
     "title": "進侍宴詩一首狀",
@@ -1842,16 +1843,16 @@
     "register": "四六駢文",
     "occasion": "賀慶",
     "char_count": 119,
-    "notable": "四六句占比 69%"
+    "notable": "四六句占比 72%"
   },
   {
     "title": "進幽州紀聖功碑狀",
     "source_group": "李德裕",
     "genre": "狀",
     "register": "四六駢文",
-    "occasion": "賀慶",
+    "occasion": "其他",
     "char_count": 158,
-    "notable": "四六句占比 82%"
+    "notable": "四六句占比 82%；篇首含原書小題"
   },
   {
     "title": "進振武節度使李忠順與臣狀一道密狀",
@@ -1859,15 +1860,15 @@
     "genre": "密狀",
     "register": "中古口語公牘",
     "occasion": "軍政實務",
-    "char_count": 245,
-    "notable": "口語公牘詞：却、緣、只"
+    "char_count": 246,
+    "notable": "計會、伏望、卻、訖、留中不出"
   },
   {
     "title": "進新舊文十卷狀",
     "source_group": "李德裕",
     "genre": "狀",
     "register": "四六駢文",
-    "occasion": "軍政實務",
+    "occasion": "賀慶",
     "char_count": 106,
     "notable": "四六句占比 76%"
   },
@@ -1895,17 +1896,17 @@
     "genre": "狀",
     "register": "四六駢文",
     "occasion": "軍政實務",
-    "char_count": 127,
-    "notable": "四六句占比 75%"
+    "char_count": 148,
+    "notable": "四六句占比 79%"
   },
   {
     "title": "進頡戛斯朝貢傳圖狀",
     "source_group": "李德裕",
     "genre": "狀",
-    "register": "四六駢文",
+    "register": "駢散兼行",
     "occasion": "軍政實務",
     "char_count": 126,
-    "notable": "四六句占比 64%"
+    "notable": "四六句占比 65%；散敘偏重；四六句占比 65%"
   },
   {
     "title": "驅逐回鶻事宜狀",
@@ -1914,7 +1915,7 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 335,
-    "notable": "口語公牘詞：商量、處分、已後、甚"
+    "notable": "未審、商量、處分、計會、即須"
   },
   {
     "title": "魏城入賊路狀",
@@ -1923,16 +1924,16 @@
     "register": "中古口語公牘",
     "occasion": "軍政實務",
     "char_count": 323,
-    "notable": "口語公牘詞：商量、更無、並無、即令"
+    "notable": "商量、排比、切要、須得、即須、即令"
   },
   {
     "title": "又奏量移官狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "舉薦",
+    "occasion": "議論說理",
     "char_count": 369,
-    "notable": ""
+    "notable": "四六句占比 70%"
   },
   {
     "title": "又答論姜公輔狀",
@@ -1940,8 +1941,8 @@
     "genre": "狀",
     "register": "駢散兼行",
     "occasion": "議論說理",
-    "char_count": 658,
-    "notable": "多設問反詰（問句 5 處）"
+    "char_count": 659,
+    "notable": "多設問反詰（正文問句 5 處）；四六句占比 53%"
   },
   {
     "title": "又答論蕭復狀",
@@ -1949,44 +1950,44 @@
     "genre": "狀",
     "register": "駢散兼行",
     "occasion": "議論說理",
-    "char_count": 302,
-    "notable": ""
+    "char_count": 301,
+    "notable": "四六句占比 77%"
   },
   {
     "title": "又論進瓜果人擬官狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "舉薦",
+    "occasion": "諫議",
     "char_count": 961,
-    "notable": "多設問反詰（問句 7 處）"
+    "notable": "多設問反詰（正文問句 7 處）；四六句占比 51%"
   },
   {
     "title": "又進量移官狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "舉薦",
-    "char_count": 984,
-    "notable": ""
+    "occasion": "議論說理",
+    "char_count": 983,
+    "notable": "四六句占比 70%"
   },
   {
     "title": "商量處置竇參事體狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "其他",
+    "occasion": "諫議",
     "char_count": 380,
-    "notable": ""
+    "notable": "四六句占比 81%"
   },
   {
     "title": "均節賦税恤百姓六條",
     "source_group": "陸贄",
-    "genre": "議",
+    "genre": "狀",
     "register": "駢散兼行",
     "occasion": "諫議",
-    "char_count": 9830,
-    "notable": "多設問反詰（問句 58 處）；含分條結構"
+    "char_count": 9828,
+    "notable": "多設問反詰（正文含自設答辯問句逾 50 處）；四六句占比 63%；含分條結構"
   },
   {
     "title": "奉天論解蕭復狀",
@@ -1995,7 +1996,7 @@
     "register": "駢散兼行",
     "occasion": "議論說理",
     "char_count": 687,
-    "notable": "多設問反詰（問句 4 處）"
+    "notable": "多設問反詰（正文問句 3 處）；四六句占比 71%"
   },
   {
     "title": "奏李建徽楊惠元兩節度兵馬狀",
@@ -2004,7 +2005,7 @@
     "register": "駢散兼行",
     "occasion": "軍政實務",
     "char_count": 600,
-    "notable": ""
+    "notable": "四六句占比 61%"
   },
   {
     "title": "奏請許渾瑊李晟等諸軍兵馬自取機便狀",
@@ -2013,7 +2014,7 @@
     "register": "駢散兼行",
     "occasion": "軍政實務",
     "char_count": 770,
-    "notable": "多設問反詰（問句 7 處）"
+    "notable": "多設問反詰（正文問句 7 處）；四六句占比 62%；含校勘瑕疵"
   },
   {
     "title": "奏議竇參等官狀",
@@ -2021,8 +2022,8 @@
     "genre": "狀",
     "register": "駢散兼行",
     "occasion": "議論說理",
-    "char_count": 567,
-    "notable": "多設問反詰（問句 5 處）"
+    "char_count": 568,
+    "notable": "跨體邊界篇；含宰臣實務語彙（商量、未審可否）；四六句占比 82%"
   },
   {
     "title": "收河中後請罷兵狀",
@@ -2030,8 +2031,8 @@
     "genre": "狀",
     "register": "駢散兼行",
     "occasion": "諫議",
-    "char_count": 2869,
-    "notable": "多設問反詰（問句 10 處）"
+    "char_count": 2874,
+    "notable": "多設問反詰（正文問句 8 處）；四六句占比 50%"
   },
   {
     "title": "興元論解蕭復狀",
@@ -2040,7 +2041,7 @@
     "register": "駢散兼行",
     "occasion": "議論說理",
     "char_count": 340,
-    "notable": ""
+    "notable": "四六句占比 68%"
   },
   {
     "title": "薦袁高等狀",
@@ -2049,7 +2050,7 @@
     "register": "駢散兼行",
     "occasion": "舉薦",
     "char_count": 286,
-    "notable": ""
+    "notable": "四六句占比 61%"
   },
   {
     "title": "請不簿録竇參莊宅狀",
@@ -2058,7 +2059,7 @@
     "register": "駢散兼行",
     "occasion": "諫議",
     "char_count": 294,
-    "notable": ""
+    "notable": "四六句占比 72%"
   },
   {
     "title": "請不與李萬榮汴州節度使狀",
@@ -2066,17 +2067,17 @@
     "genre": "狀",
     "register": "駢散兼行",
     "occasion": "諫議",
-    "char_count": 1613,
-    "notable": "多設問反詰（問句 15 處）"
+    "char_count": 1614,
+    "notable": "多設問反詰（正文問句 15 處）；四六句占比 68%"
   },
   {
     "title": "請撫循李楚琳狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "其他",
+    "occasion": "軍政實務",
     "char_count": 636,
-    "notable": ""
+    "notable": "四六句占比 63%；多反詰句（原標嘆號）"
   },
   {
     "title": "請數對群臣兼許令論事狀",
@@ -2084,8 +2085,8 @@
     "genre": "狀",
     "register": "駢散兼行",
     "occasion": "議論說理",
-    "char_count": 4248,
-    "notable": "多設問反詰（問句 16 處）；含分條結構"
+    "char_count": 4250,
+    "notable": "多設問反詰（正文問句 16 處）；四六句占比 41%"
   },
   {
     "title": "請減京東水運收脚價於沿邊州鎮儲蓄軍糧事宜狀",
@@ -2093,8 +2094,8 @@
     "genre": "狀",
     "register": "駢散兼行",
     "occasion": "軍政實務",
-    "char_count": 4250,
-    "notable": "多設問反詰（問句 5 處）；含分條結構"
+    "char_count": 4255,
+    "notable": "多設問反詰（正文問句 5 處）；四六句占比 56%"
   },
   {
     "title": "請罷瓊林大盈二庫狀",
@@ -2102,35 +2103,35 @@
     "genre": "狀",
     "register": "駢散兼行",
     "occasion": "諫議",
-    "char_count": 1304,
-    "notable": "多設問反詰（問句 8 處）"
+    "char_count": 1306,
+    "notable": "多設問反詰（正文問句 7 處）；四六句占比 67%"
   },
   {
     "title": "請許臺省長官舉薦屬吏狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "舉薦",
+    "occasion": "議論說理",
     "char_count": 3355,
-    "notable": "多設問反詰（問句 9 處）"
+    "notable": "多設問反詰（正文問句 6 處）；四六句占比 59%"
   },
   {
     "title": "請遣使臣宣撫諸道遭水州縣狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "其他",
+    "occasion": "諫議",
     "char_count": 945,
-    "notable": "多設問反詰（問句 5 處）"
+    "notable": "多設問反詰（正文問句 4 處）；四六句占比 68%"
   },
   {
     "title": "請還田緒所寄撰碑文馬絹狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "諫議",
+    "occasion": "辭讓",
     "char_count": 343,
-    "notable": ""
+    "notable": "四六句占比 75%"
   },
   {
     "title": "請邊城貯備米粟等狀",
@@ -2139,7 +2140,7 @@
     "register": "駢散兼行",
     "occasion": "軍政實務",
     "char_count": 388,
-    "notable": ""
+    "notable": "四六句占比 74%"
   },
   {
     "title": "請釋趙貴先罪狀",
@@ -2148,7 +2149,7 @@
     "register": "駢散兼行",
     "occasion": "諫議",
     "char_count": 808,
-    "notable": "多設問反詰（問句 8 處）"
+    "notable": "多設問反詰（正文問句 5 處）；四六句占比 74%"
   },
   {
     "title": "論中官及朝官賜名定難功臣狀",
@@ -2157,34 +2158,34 @@
     "register": "駢散兼行",
     "occasion": "議論說理",
     "char_count": 759,
-    "notable": "多設問反詰（問句 8 處）"
+    "notable": "多設問反詰（正文問句 8 處）；四六句占比 80%"
   },
   {
     "title": "論依京兆所請折納事狀",
     "source_group": "陸贄",
     "genre": "狀",
-    "register": "駢散兼行",
+    "register": "中古口語公牘",
     "occasion": "議論說理",
-    "char_count": 227,
-    "notable": "多設問反詰（問句 3 處）"
+    "char_count": 226,
+    "notable": "未審、處分；原檔含引號瑕疵"
   },
   {
     "title": "論兩河及淮西利害狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "議論說理",
-    "char_count": 2675,
-    "notable": "多設問反詰（問句 9 處）"
+    "occasion": "軍政實務",
+    "char_count": 2674,
+    "notable": "多設問反詰（正文問句 9 處）；四六句占比 54%"
   },
   {
     "title": "論前所答奏未施行狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "議論說理",
+    "occasion": "諫議",
     "char_count": 2621,
-    "notable": "多設問反詰（問句 10 處）"
+    "notable": "多設問反詰（正文問句 10 處）；四六句占比 62%"
   },
   {
     "title": "論叙遷幸之由狀",
@@ -2193,7 +2194,7 @@
     "register": "駢散兼行",
     "occasion": "議論說理",
     "char_count": 2114,
-    "notable": "多設問反詰（問句 3 處）"
+    "notable": "多設問反詰（正文問句 3 處）；四六句占比 55%"
   },
   {
     "title": "論奏當今所切務狀",
@@ -2202,25 +2203,25 @@
     "register": "駢散兼行",
     "occasion": "議論說理",
     "char_count": 964,
-    "notable": "多設問反詰（問句 4 處）"
+    "notable": "多設問反詰（正文問句 4 處）；四六句占比 52%"
   },
   {
     "title": "論宣令除裴延齡度支使狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "議論說理",
-    "char_count": 515,
-    "notable": ""
+    "occasion": "諫議",
+    "char_count": 516,
+    "notable": "四六句占比 70%；前半口語後半四六（跨體邊界）"
   },
   {
     "title": "論尊號加字狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "賀慶",
+    "occasion": "諫議",
     "char_count": 256,
-    "notable": ""
+    "notable": "四六句占比 80%"
   },
   {
     "title": "論嶺南請於安南置市舶中使狀",
@@ -2229,16 +2230,16 @@
     "register": "駢散兼行",
     "occasion": "議論說理",
     "char_count": 277,
-    "notable": "多設問反詰（問句 4 處）"
+    "notable": "多設問反詰（正文問句 4 處）；四六句占比 79%"
   },
   {
     "title": "論左降官准赦合量移事狀",
     "source_group": "陸贄",
     "genre": "狀",
-    "register": "駢散兼行",
-    "occasion": "舉薦",
+    "register": "中古口語公牘",
+    "occasion": "軍政實務",
     "char_count": 177,
-    "notable": ""
+    "notable": "未審、商量"
   },
   {
     "title": "論度支令京兆府折税市草事狀",
@@ -2246,17 +2247,17 @@
     "genre": "狀",
     "register": "駢散兼行",
     "occasion": "議論說理",
-    "char_count": 1090,
-    "notable": "多設問反詰（問句 8 處）"
+    "char_count": 1091,
+    "notable": "多設問反詰（正文問句 8 處）；四六句占比 76%"
   },
   {
     "title": "論擬與翰林學士改轉狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "舉薦",
+    "occasion": "辭讓",
     "char_count": 433,
-    "notable": "多設問反詰（問句 3 處）"
+    "notable": "多設問反詰（正文問句 3 處）；四六句占比 69%"
   },
   {
     "title": "論替換李楚琳狀",
@@ -2265,16 +2266,16 @@
     "register": "駢散兼行",
     "occasion": "議論說理",
     "char_count": 779,
-    "notable": "多設問反詰（問句 7 處）"
+    "notable": "多設問反詰（正文問句 7 處）；四六句占比 67%"
   },
   {
     "title": "論朝官闕員及刺史等改轉倫序狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "舉薦",
-    "char_count": 3960,
-    "notable": "多設問反詰（問句 14 處）"
+    "occasion": "議論說理",
+    "char_count": 3959,
+    "notable": "多設問反詰（正文問句 14 處）；四六句占比 54%；含分條結構"
   },
   {
     "title": "論李晟所管兵馬狀",
@@ -2283,7 +2284,7 @@
     "register": "駢散兼行",
     "occasion": "軍政實務",
     "char_count": 457,
-    "notable": ""
+    "notable": "四六句占比 82%；偏實務短狀（0 分號）"
   },
   {
     "title": "論淮西管内水損處請同諸道遣宣慰使狀",
@@ -2291,8 +2292,8 @@
     "genre": "狀",
     "register": "駢散兼行",
     "occasion": "軍政實務",
-    "char_count": 634,
-    "notable": ""
+    "char_count": 636,
+    "notable": "四六句占比 75%"
   },
   {
     "title": "論緣邊守備事宜狀",
@@ -2300,53 +2301,53 @@
     "genre": "狀",
     "register": "駢散兼行",
     "occasion": "軍政實務",
-    "char_count": 5762,
-    "notable": "多設問反詰（問句 14 處）；含分條結構"
+    "char_count": 5766,
+    "notable": "多設問反詰（正文問句 14 處）；四六句占比 51%；含分條結構"
   },
   {
     "title": "論續從賊中赴行在官等狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "軍政實務",
-    "char_count": 1795,
-    "notable": "多設問反詰（問句 5 處）"
+    "occasion": "諫議",
+    "char_count": 1796,
+    "notable": "多設問反詰（正文問句 5 處）；四六句占比 67%"
   },
   {
     "title": "論裴延齡姦蠹書",
     "source_group": "陸贄",
-    "genre": "論",
+    "genre": "書",
     "register": "駢散兼行",
     "occasion": "諫議",
-    "char_count": 6410,
-    "notable": "多設問反詰（問句 29 處）"
+    "char_count": 6416,
+    "notable": "多設問反詰（正文問句 26 處）；四六句占比 64%；含分條結構"
   },
   {
     "title": "論解姜公輔狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "議論說理",
-    "char_count": 1663,
-    "notable": "多設問反詰（問句 14 處）"
+    "occasion": "諫議",
+    "char_count": 1664,
+    "notable": "多設問反詰（正文問句 14 處）；四六句占比 51%"
   },
   {
     "title": "論請優奬曲環所領將士狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "議論說理",
+    "occasion": "軍政實務",
     "char_count": 361,
-    "notable": ""
+    "notable": "四六句占比 69%"
   },
   {
     "title": "論賜渾瑊詔書爲取散失内人等議狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "議論說理",
-    "char_count": 1045,
-    "notable": "多設問反詰（問句 7 處）"
+    "occasion": "諫議",
+    "char_count": 1046,
+    "notable": "多設問反詰（正文問句 7 處）；四六句占比 66%"
   },
   {
     "title": "論赦書事條狀",
@@ -2354,35 +2355,35 @@
     "genre": "狀",
     "register": "駢散兼行",
     "occasion": "議論說理",
-    "char_count": 682,
-    "notable": "多設問反詰（問句 4 處）"
+    "char_count": 683,
+    "notable": "多設問反詰（正文問句 4 處）；四六句占比 65%"
   },
   {
     "title": "論進獻瓜果人擬官狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "舉薦",
+    "occasion": "諫議",
     "char_count": 173,
-    "notable": ""
+    "notable": "四六句占比 61%"
   },
   {
     "title": "論關中事宜狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "議論說理",
-    "char_count": 2233,
-    "notable": "多設問反詰（問句 9 處）"
+    "occasion": "軍政實務",
+    "char_count": 2235,
+    "notable": "多設問反詰（正文問句 9 處）；四六句占比 56%"
   },
   {
     "title": "論齊映齊抗官狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "議論說理",
+    "occasion": "舉薦",
     "char_count": 213,
-    "notable": ""
+    "notable": "四六句占比 65%"
   },
   {
     "title": "謝密旨因論所宣事狀",
@@ -2390,35 +2391,35 @@
     "genre": "狀",
     "register": "駢散兼行",
     "occasion": "議論說理",
-    "char_count": 3468,
-    "notable": "多設問反詰（問句 24 處）；含分條結構"
+    "char_count": 3471,
+    "notable": "多設問反詰（正文問句 24 處）；四六句占比 66%"
   },
   {
     "title": "議汴州逐劉士寧事狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "議論說理",
+    "occasion": "軍政實務",
     "char_count": 267,
-    "notable": ""
+    "notable": "四六句占比 69%"
   },
   {
     "title": "賀吐蕃尚結贊抽軍迴歸狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "賀慶",
-    "char_count": 1307,
-    "notable": "多設問反詰（問句 5 處）"
+    "occasion": "軍政實務",
+    "char_count": 1309,
+    "notable": "多設問反詰（正文問句 5 處）；四六句占比 73%"
   },
   {
     "title": "重論尊號狀",
     "source_group": "陸贄",
     "genre": "狀",
     "register": "駢散兼行",
-    "occasion": "賀慶",
-    "char_count": 569,
-    "notable": ""
+    "occasion": "諫議",
+    "char_count": 568,
+    "notable": "四六句占比 44%"
   },
   {
     "title": "鑾駕將還宮闕論發日狀",
@@ -2426,7 +2427,7 @@
     "genre": "狀",
     "register": "駢散兼行",
     "occasion": "議論說理",
-    "char_count": 489,
-    "notable": "多設問反詰（問句 4 處）"
+    "char_count": 490,
+    "notable": "多設問反詰（正文問句 4 處）；四六句占比 80%"
   }
 ]

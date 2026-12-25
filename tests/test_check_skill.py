@@ -213,7 +213,8 @@ class RepoAndCLITests(unittest.TestCase):
         stats_out = out_buf.getvalue()
         self.assertIn("=== 六朝駢論 (3 篇", stats_out)
         self.assertIn("臣等:", stats_out)
-        self.assertNotIn("文選/解尚書表.md", stats_out)
+        self.assertNotIn("李德裕/進任畹李丕與臣狀共三道密狀.md", stats_out)
+        self.assertNotIn("崔致遠/奏李楷已下參軍等狀.md", stats_out)
 
 
 class PackWebTests(unittest.TestCase):

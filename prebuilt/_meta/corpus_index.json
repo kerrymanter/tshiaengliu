@@ -6,7 +6,7 @@
     "register": "四六駢文",
     "occasion": "軍政實務",
     "char_count": 316,
-    "notable": "四六句占比 80%"
+    "notable": "四六句占比 80%；含缺字□"
   },
   {
     "title": "奏招降福建道草賊狀",
@@ -240,7 +240,7 @@
     "register": "四六駢文",
     "occasion": "賀慶",
     "char_count": 424,
-    "notable": "四六句占比 59%；含校勘瑕疵"
+    "notable": "四六句占比 59%"
   },
   {
     "title": "賀殺黄巢賊徒狀",
@@ -330,7 +330,7 @@
     "register": "六朝駢論",
     "occasion": "議論說理",
     "char_count": 1571,
-    "notable": "四六句占比 61%；分號 13.4/千字；問句 9 處；含校勘瑕疵"
+    "notable": "四六句占比 61%；分號 13.4/千字；問句 9 處"
   },
   {
     "title": "廣絶交論",
@@ -338,8 +338,8 @@
     "genre": "論",
     "register": "六朝駢論",
     "occasion": "議論說理",
-    "char_count": 1498,
-    "notable": "四六句占比 59%；分號 7.3/千字；問句 4 處；含校勘瑕疵"
+    "char_count": 1499,
+    "notable": "四六句占比 59%；分號 7.3/千字；問句 4 處"
   },
   {
     "title": "求加贈劉前軍表",
@@ -365,8 +365,8 @@
     "genre": "表",
     "register": "四六駢文",
     "occasion": "其他",
-    "char_count": 455,
-    "notable": "四六句占比 70%"
+    "char_count": 456,
+    "notable": "四六句占比 71%"
   },
   {
     "title": "至洛陽謁五陵表",
@@ -393,7 +393,7 @@
     "register": "四六駢文",
     "occasion": "舉薦",
     "char_count": 375,
-    "notable": "四六句占比 73%；含校勘瑕疵"
+    "notable": "四六句占比 73%"
   },
   {
     "title": "解尚書表",
@@ -401,8 +401,8 @@
     "genre": "表",
     "register": "四六駢文",
     "occasion": "辭讓",
-    "char_count": 241,
-    "notable": "四六句占比 79%；含校勘瑕疵"
+    "char_count": 242,
+    "notable": "四六句占比 77%"
   },
   {
     "title": "讓中書令表",
@@ -411,7 +411,7 @@
     "register": "駢散兼行",
     "occasion": "辭讓",
     "char_count": 686,
-    "notable": "多設問反詰（正文問句 4 處）；四六句占比 74%；含校勘瑕疵"
+    "notable": "多設問反詰（正文問句 4 處）；四六句占比 72%"
   },
   {
     "title": "讓代兄襲封表",
@@ -420,7 +420,7 @@
     "register": "四六駢文",
     "occasion": "辭讓",
     "char_count": 194,
-    "notable": "四六句占比 67%；含校勘瑕疵"
+    "notable": "四六句占比 67%"
   },
   {
     "title": "讓吏部封侯第一表",
@@ -428,8 +428,8 @@
     "genre": "表",
     "register": "四六駢文",
     "occasion": "辭讓",
-    "char_count": 769,
-    "notable": "四六句占比 72%"
+    "char_count": 773,
+    "notable": "四六句占比 73%"
   },
   {
     "title": "讓宣城郡公第一表",
@@ -446,8 +446,8 @@
     "genre": "論",
     "register": "六朝駢論",
     "occasion": "議論說理",
-    "char_count": 2007,
-    "notable": "四六句占比 57%；分號 11.5/千字；問句 12 處；含校勘瑕疵"
+    "char_count": 2006,
+    "notable": "四六句占比 57%；分號 11.5/千字；問句 12 處"
   },
   {
     "title": "以妖星見賀德音表",
@@ -1041,8 +1041,8 @@
     "genre": "狀",
     "register": "四六駢文",
     "occasion": "辭讓",
-    "char_count": 267,
-    "notable": "四六句占比 78%；含「臣某。」省稱及校勘瑕疵"
+    "char_count": 269,
+    "notable": "四六句占比 79%"
   },
   {
     "title": "牛僧孺等奉敕公卿集議須便施行其中有未盡處須更令分析謹連如前狀",
@@ -1644,7 +1644,7 @@
     "genre": "狀",
     "register": "中古口語公牘",
     "occasion": "軍政實務",
-    "char_count": 208,
+    "char_count": 207,
     "notable": "處分、排比"
   },
   {
@@ -1761,8 +1761,8 @@
     "genre": "表",
     "register": "四六駢文",
     "occasion": "辭讓",
-    "char_count": 323,
-    "notable": "四六句占比 66%"
+    "char_count": 325,
+    "notable": "四六句占比 67%"
   },
   {
     "title": "讓太尉第二表",
@@ -1770,8 +1770,8 @@
     "genre": "表",
     "register": "四六駢文",
     "occasion": "辭讓",
-    "char_count": 180,
-    "notable": "四六句占比 64%"
+    "char_count": 182,
+    "notable": "四六句占比 67%"
   },
   {
     "title": "讓官表",
@@ -1788,8 +1788,8 @@
     "genre": "表",
     "register": "四六駢文",
     "occasion": "辭讓",
-    "char_count": 351,
-    "notable": "四六句占比 73%"
+    "char_count": 355,
+    "notable": "四六句占比 76%；含云云"
   },
   {
     "title": "讓張仲武與臣書四紙狀",
@@ -2014,7 +2014,7 @@
     "register": "駢散兼行",
     "occasion": "軍政實務",
     "char_count": 770,
-    "notable": "多設問反詰（正文問句 7 處）；四六句占比 62%；含校勘瑕疵"
+    "notable": "多設問反詰（正文問句 7 處）；四六句占比 62%"
   },
   {
     "title": "奏議竇參等官狀",
@@ -2121,8 +2121,8 @@
     "genre": "狀",
     "register": "駢散兼行",
     "occasion": "諫議",
-    "char_count": 945,
-    "notable": "多設問反詰（正文問句 4 處）；四六句占比 68%"
+    "char_count": 946,
+    "notable": "多設問反詰（正文問句 4 處）；四六句占比 67%"
   },
   {
     "title": "請還田緒所寄撰碑文馬絹狀",
@@ -2167,7 +2167,7 @@
     "register": "中古口語公牘",
     "occasion": "議論說理",
     "char_count": 226,
-    "notable": "未審、處分；原檔含引號瑕疵"
+    "notable": "未審、處分"
   },
   {
     "title": "論兩河及淮西利害狀",

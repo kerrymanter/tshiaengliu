@@ -19,6 +19,7 @@ from check_skill import (
     MAX_WEB_NESTING,
     MAX_WEB_SKILL_BYTES,
     ROOT,
+    check_toc_anchors,
     extract_local_paths,
     is_clean_allusion,
     replace_once,
@@ -38,14 +39,25 @@ def _extract_section(text: str, heading: str, next_heading: str | None = None) -
     return body
 
 
+def _resolve_source_dir(root: Path, target_dir: str | None) -> str:
+    if target_dir is not None:
+        return target_dir
+    return "distilled" if (root / "distilled/風格DNA.md").is_file() else "prebuilt"
+
+
 def _extract_web_exemplar_groups(skill_text: str, ext_text: str) -> list[list[str]]:
     sec1 = _extract_section(skill_text, "## 一、", "## 二、")
-    core_blocks = re.split(r"(?m)^\d+\.\s+", sec1)[1:4]
-    if len(core_blocks) != 3:
-        raise ValueError(f"could not parse 3 core register blocks from SKILL.md (got {len(core_blocks)})")
+    core_blocks = re.split(r"(?m)^\d+\.\s+", sec1)[1:]
+    if len(core_blocks) < 3:
+        raise ValueError(f"could not parse core register blocks from SKILL.md (got {len(core_blocks)})")
     ext_s2 = _extract_section(ext_text, "## 二、", "## 三、")
     ext_s3 = _extract_section(ext_text, "## 三、")
-    groups = [RAW_EXEMPLAR_RE.findall(block) for block in (core_blocks[0], core_blocks[2], ext_s2, ext_s3)]
+    g_lunshi = RAW_EXEMPLAR_RE.findall(ext_s2)
+    g_sixdyn = RAW_EXEMPLAR_RE.findall(ext_s3)
+    lunshi_set = set(g_lunshi)
+    g_ldy = RAW_EXEMPLAR_RE.findall(core_blocks[0])
+    g_siliu = [p for p in RAW_EXEMPLAR_RE.findall(core_blocks[2]) if p not in lunshi_set]
+    groups = [g_ldy, g_siliu, g_lunshi, g_sixdyn]
     if not all(groups):
         raise ValueError(f"missing exemplars in one of the 4 web registers: {[len(g) for g in groups]}")
     return groups
@@ -53,6 +65,14 @@ def _extract_web_exemplar_groups(skill_text: str, ext_text: str) -> list[list[st
 
 def _build_web_core_guide(core_text: str, exemplar_count: int) -> str:
     web_core = core_text
+    web_core, n_toc1 = re.subn(
+        r"(?m)^-\s*\[一、[^\]]+\]\(#[^)]+\)\s*$",
+        "- [一、核心語體與優先序](#一核心語體與優先序)",
+        web_core,
+        count=1,
+    )
+    if n_toc1 != 1:
+        raise ValueError(f"expected 1 first-section TOC line, updated {n_toc1}")
     web_core, n_toc = re.subn(r"(?m)^-\s*\[三、駢散兼行[^\n]*\n", "", web_core)
     if n_toc != 1:
         raise ValueError(f"expected 1 駢散兼行 TOC line, removed {n_toc}")
@@ -74,26 +94,48 @@ def _build_web_core_guide(core_text: str, exemplar_count: int) -> str:
         "本指南整合自 `raw/` 歷代唐與六朝語料",
         f"本指南為網頁端精簡包（內附 {exemplar_count} 篇實操範文），統計基準整合自全庫唐與六朝語料",
     )
-    web_core = replace_once(web_core, "## 一、三體路由與優先序", "## 一、核心語體與優先序")
+    web_core, n_h1 = re.subn(r"(?m)^## 一、(?:三|四)體路由與優先序$", "## 一、核心語體與優先序", web_core, count=1)
+    if n_h1 != 1:
+        raise ValueError(f"expected 1 routing heading, updated {n_h1}")
     web_core = replace_once(web_core, "**中古口語公牘**與**駢散兼行**屬實務與論辨體", "**中古口語公牘**屬日常實務體")
     web_core = replace_once(web_core, "**四六駢文**屬禮儀文辭體", "**四六駢文**（含禮辭與論事）及**六朝駢論**屬典雅文辭體")
-    web_core = replace_once(web_core, "下表標示口語公牘常用寫法與特色詞（對照偏駢散／文言傾向）", "下表標示口語公牘常用寫法與特色詞（對照偏文言傾向）")
+    web_core = replace_once(web_core, "對照偏駢散／文言傾向", "對照偏文言傾向")
+    web_core = replace_once(web_core, "| 相較駢散／文言傾向 |", "| 相較文言傾向 |")
     web_core = replace_once(web_core, "## 四、四六駢文", "## 三、四六駢文")
     web_core = replace_once(
         web_core,
         "讀 `allusions/INDEX.md` 按主題取對應分片 CSV，本機環境亦可執行 `python3 scripts/check_skill.py --allusion <關鍵詞>` 跨片檢索。",
         "讀 `allusions/INDEX.md` 按主題取對應分片 CSV 核對出處原文。",
     )
-    if "陸贄" in web_core or "駢散兼行" in web_core or "scripts/" in web_core:
+    if "陸贄" in web_core or "駢散" in web_core or "scripts/" in web_core:
         raise ValueError("web core guide still contains stripped Lu Zhi or local script references")
+    broken = check_toc_anchors(web_core)
+    if broken:
+        raise ValueError(f"web core guide has broken TOC anchors: {broken}")
     return web_core
 
 
-def pack_web(out_zip: str, root: Path = ROOT) -> list[str]:
+def _build_web_ext_guide(ext_text: str) -> str:
+    web_ext, _ = re.subn(r"(?m)^\|[^\n]*駢散兼行[^\n]*\n", "", ext_text)
+    web_ext = web_ext.replace("，深度論辨用「駢散兼行」", "")
+    web_ext = web_ext.replace("（含駢散兼行之全庫路由見 `prebuilt/風格DNA.md`）", "")
+    if "陸贄" in web_ext or "駢散" in web_ext or "scripts/" in web_ext:
+        raise ValueError("web ext guide still contains stripped Lu Zhi or local script references")
+    return web_ext
+
+
+def pack_web(out_zip: str, root: Path = ROOT, target_dir: str | None = None) -> list[str]:
     errors: list[str] = []
+    src_dir = _resolve_source_dir(root, target_dir)
     skill_text = (root / "SKILL.md").read_text(encoding="utf-8")
-    core_guide = root / "prebuilt/風格DNA.md"
-    ext_guide = root / "prebuilt/擴充語體.md"
+    core_guide = root / src_dir / "風格DNA.md"
+    ext_guide = root / src_dir / "擴充語體.md"
+    if not ext_guide.is_file():
+        ext_guide = root / "prebuilt/擴充語體.md"
+    if not core_guide.is_file():
+        return [f"missing {core_guide.relative_to(root)}"]
+    if not ext_guide.is_file():
+        return [f"missing {ext_guide.relative_to(root)}"]
     ext_text = ext_guide.read_text(encoding="utf-8")
 
     try:
@@ -104,8 +146,9 @@ def pack_web(out_zip: str, root: Path = ROOT) -> list[str]:
 
     try:
         web_core = _build_web_core_guide(core_guide.read_text(encoding="utf-8"), len(exemplars))
+        web_ext = _build_web_ext_guide(ext_text)
     except ValueError as exc:
-        return [f"web core guide transform failed: {exc}"]
+        return [f"web guide transform failed: {exc}"]
 
     web_allusions: dict[str, bytes] = {}
     web_index = (root / "allusions/INDEX.md").read_text(encoding="utf-8")
@@ -113,7 +156,16 @@ def pack_web(out_zip: str, root: Path = ROOT) -> list[str]:
     for shard in sorted((root / "allusions").glob("*.csv")):
         with shard.open(encoding="utf-8", newline="") as f:
             rows = list(csv.reader(f))
-        clean_rows = [r for r in rows[1:] if is_clean_allusion(r[1].strip(), r[2].strip())]
+        if not rows or rows[0] != ["allusion", "source_text1", "source_text2"]:
+            errors.append(f"bad allusion CSV header in {shard.name}")
+            continue
+        clean_rows = []
+        for row_num, r in enumerate(rows[1:], start=2):
+            if len(r) != 3:
+                errors.append(f"malformed row in {shard.name}:{row_num} (expected 3 columns, got {len(r)})")
+                continue
+            if is_clean_allusion(r[1].strip(), r[2].strip()):
+                clean_rows.append(r)
         buf = io.StringIO()
         csv.writer(buf, lineterminator="\n").writerows([rows[0], *clean_rows])
         web_allusions[f"allusions/{shard.name}"] = buf.getvalue().encode("utf-8")
@@ -132,18 +184,20 @@ def pack_web(out_zip: str, root: Path = ROOT) -> list[str]:
     fmt_list = lambda paths: "\n".join(f"     - `{p}`" for p in paths)
     name = "tshiaengliu"
     desc = (
-        "賦予對話與寫作唐代及六朝四層語體（預設李德裕中古口語公牘，禮辭賀讓用四六駢文，"
+        "賦予對話與寫作唐代及六朝四體語體（預設李德裕中古口語公牘，禮辭賀讓用四六駢文，"
         "分析論事與陳情用崔致遠與李商隱四六，哲理世情長論用六朝駢論，並附《初學記》典故庫）。"
-        "僅於用戶要求啟用清流話風、古風公牘或四六駢文寫作時使用。"
+        "用戶會話伊始輸入漢語時預設啟用並持續保持，對話與預設產物語言一致（除非用戶另有指定）；"
+        "審計本技能或非漢語對話時不啟用。"
     )
+    compat = "純文本指南、範文與典故表，無外部腳本依賴。"
     if len(name) > 64 or len(desc) > 1024:
         errors.append(f"web frontmatter exceeds limits: name={len(name)}, desc={len(desc)}")
 
     web_skill = (
-        f"---\nname: {name}\ndescription: {desc}\n---\n\n"
+        f"---\nname: {name}\ndescription: {desc}\ncompatibility: {compat}\n---\n\n"
         "# 清流話風（tshiaengliu 網頁端四體本）\n\n"
         "## 一、啟用與按需載入\n\n"
-        "啟用後，對話與所生成的報告、文章、說明預設皆採本風格（除非用戶另有指定）。按當前場合載入對應指南與實操範文：\n\n"
+        "用戶會話伊始輸入漢語時即預設啟用並全程保持（審計本技能或用戶另有指定時除外），對話與所生成的報告、文章、說明預設皆採本風格。按當前場合載入對應指南與實操範文：\n\n"
         f"1. **日常啟用（預設：中古口語公牘，李德裕密狀 {len(groups[0])} 篇）**：\n"
         "   - 讀取 `prebuilt/風格DNA.md` 與 `prebuilt/擴充語體.md`（掌握四體路由與各檔分際）。\n"
         "   - 讀取以下李德裕密狀校準短句節奏、文白比例與條疏體例：\n"
@@ -176,7 +230,7 @@ def pack_web(out_zip: str, root: Path = ROOT) -> list[str]:
     payload: dict[str, bytes] = {
         "SKILL.md": web_skill.encode("utf-8"),
         "prebuilt/風格DNA.md": web_core.encode("utf-8"),
-        "prebuilt/擴充語體.md": ext_guide.read_bytes(),
+        "prebuilt/擴充語體.md": web_ext.encode("utf-8"),
     }
     for rel in exemplars:
         p = root / rel
@@ -220,7 +274,7 @@ def pack_web(out_zip: str, root: Path = ROOT) -> list[str]:
     if zip_size > MAX_WEB_BYTES:
         return [f"web zip compressed size too large: {zip_size}"]
     print(
-        f"PACKED {out_path}: {len(payload)} files ({len(exemplars)} exemplars, "
+        f"PACKED {out_path} ({src_dir}): {len(payload)} files ({len(exemplars)} exemplars, "
         f"{web_pair_count} clean allusion pairs), "
         f"{zip_size / 1024:.1f} KB zip / {raw_bytes / 1024:.1f} KB raw."
     )
@@ -230,8 +284,9 @@ def pack_web(out_zip: str, root: Path = ROOT) -> list[str]:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Build Gemini Web App 4-register skill ZIP.")
     parser.add_argument("out_zip", nargs="?", default="dist/tshiaengliu-web.zip", help="Output ZIP path")
+    parser.add_argument("--target", default=None, help="Source directory (default: distilled if present, else prebuilt)")
     args = parser.parse_args(argv)
-    errs = pack_web(args.out_zip)
+    errs = pack_web(args.out_zip, target_dir=args.target)
     for err in errs:
         print(f"ERROR: {err}", file=sys.stderr)
     return 1 if errs else 0
